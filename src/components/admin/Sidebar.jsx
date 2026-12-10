@@ -1,47 +1,52 @@
-
 import { signOut } from "firebase/auth";
+import toast from "react-hot-toast";
 import { auth } from "../../firebase/firebase";
-function Sidebar({ page, setPage }) {
-  const menus = [
-  { id: "dashboard", title: "📊 Dashboard" },
-  { id: "members", title: "👤 Members" },   // <-- ADD THIS
-  { id: "clans", title: "👥 Clan Manager" },
-  { id: "events", title: "📅 Events" },
-  { id: "gallery", title: "🖼 Gallery" },
-  { id: "settings", title: "⚙ Settings" },
+
+const menus = [
+  { id: "dashboard", title: "Dashboard" },
+  { id: "members", title: "Members" },
+  { id: "clans", title: "Clan manager" },
+  { id: "events", title: "Events" },
+  { id: "gallery", title: "Gallery" },
 ];
 
-const handleLogout = async () => {
-  await signOut(auth);
-};
+function Sidebar({ page, setPage }) {
+  async function handleLogout() {
+    try {
+      await signOut(auth);
+    } catch (error) {
+      console.error("Admin sign-out failed.", error);
+      toast.error("Sign-out failed. Please try again.");
+    }
+  }
 
   return (
-    <aside className="w-72 border-r border-cyan-500/20 bg-[#0B1120] p-6">
-      <h1 className="mb-10 text-3xl font-bold text-cyan-400">
-        SQS Admin
-      </h1>
-
-      <div className="space-y-3">
+    <aside className="w-full shrink-0 border-b border-white/10 bg-[#0B1120] p-4 lg:min-h-screen lg:w-64 lg:border-b-0 lg:border-r lg:p-6">
+      <h1 className="mb-4 text-xl font-bold text-sky-200 lg:mb-8 lg:text-2xl">SQS Admin</h1>
+      <nav aria-label="Admin sections" className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
         {menus.map((menu) => (
           <button
             key={menu.id}
+            type="button"
             onClick={() => setPage(menu.id)}
-            className={`w-full rounded-xl px-4 py-3 text-left font-semibold transition ${
+            aria-current={page === menu.id ? "page" : undefined}
+            className={`shrink-0 rounded-xl px-4 py-3 text-left text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300 lg:w-full ${
               page === menu.id
-                ? "bg-cyan-500 text-black"
-                : "text-white hover:bg-white/10"
+                ? "bg-sky-300 text-slate-950"
+                : "text-slate-200 hover:bg-white/10"
             }`}
           >
             {menu.title}
           </button>
         ))}
-      </div>
+      </nav>
       <button
-  onClick={handleLogout}
-  className="mt-10 w-full rounded-xl bg-red-500 px-4 py-3 font-bold text-white transition hover:bg-red-600"
->
-  Logout
-</button>
+        type="button"
+        onClick={handleLogout}
+        className="mt-3 rounded-xl border border-red-300/20 px-4 py-3 text-sm font-semibold text-red-200 transition hover:bg-red-300/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-200 lg:mt-8 lg:w-full"
+      >
+        Sign out
+      </button>
     </aside>
   );
 }

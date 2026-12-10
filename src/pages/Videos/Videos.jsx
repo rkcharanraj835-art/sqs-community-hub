@@ -6,7 +6,7 @@ import creators from "../../data/videos";
 
 function Videos() {
   return (
-    <main className="min-h-screen bg-[#05070D] py-28">
+    <main className="min-h-screen bg-[#080b12] py-28">
       <div className="mx-auto max-w-7xl px-6">
 
         <SectionHeader
@@ -31,7 +31,7 @@ function Videos() {
                 y: -8,
                 scale: 1.02,
               }}
-              className="overflow-hidden rounded-3xl border border-red-500/20 bg-white/5 backdrop-blur-xl transition-all duration-300 hover:border-red-500 hover:shadow-[0_0_35px_rgba(255,0,0,0.25)]"
+              className="overflow-hidden rounded-xl border border-red-500/20 bg-[#111827]  transition-all duration-300 hover:border-red-500 hover:shadow-[0_0_35px_rgba(255,0,0,0.25)]"
             >
 
               <div className="relative">
@@ -39,6 +39,8 @@ function Videos() {
                 <img
                   src={creator.thumbnail}
                   alt={creator.name}
+                  loading="lazy"
+                  decoding="async"
                   className="h-56 w-full object-cover"
                 />
 
@@ -66,13 +68,15 @@ function Videos() {
                   Subscribers: {creator.subscribers}
                 </p>
 
-                <button
-                  onClick={() => window.open(creator.channel, "_blank")}
-                  className="mt-8 flex w-full items-center justify-center gap-3 rounded-2xl bg-red-600 px-6 py-4 font-semibold text-white transition hover:bg-red-500"
+                <a
+                  href={creator.channel}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 flex w-full items-center justify-center gap-3 rounded-lg bg-red-600 px-6 py-4 font-semibold text-white transition hover:bg-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-200"
                 >
                   <FaYoutube />
                   Visit Channel
-                </button>
+                </a>
 
               </div>
 

@@ -34,7 +34,7 @@ export const mechs = [
 
   {
     id: 4,
-    name: "Outlaw ",
+    name: "Outlaw",
     image: outlaw ,
     role: "Attacker",
   },
@@ -48,7 +48,7 @@ export const mechs = [
 
   {
     id: 6,
-    name: "Normad",
+    name: "Nomad",
     image: normad,
     role: "Scout",
   },

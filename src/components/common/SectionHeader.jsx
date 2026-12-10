@@ -1,35 +1,24 @@
 import { motion } from "framer-motion";
 
-function SectionHeader({
-  subtitle,
-  title,
-  description,
-  align = "center",
-}) {
+function SectionHeader({ subtitle, title, description, align = "left" }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 30 }}
+    <motion.header
+      initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.6 }}
-      className={`mb-16 ${
-        align === "center" ? "text-center" : "text-left"
-      }`}
+      transition={{ duration: 0.35 }}
+      className={`mb-12 border-b border-[#f2f5ff]/15 pb-7 ${align === "center" ? "text-center" : "text-left"}`}
     >
-      <p className="text-sm font-semibold uppercase tracking-[8px] text-cyan-400">
-        {subtitle}
-      </p>
-
-      <h2 className="mt-4 font-orbitron text-4xl font-black text-white md:text-6xl">
+      <p className="sqs-eyebrow">{subtitle}</p>
+      <h1 className="sqs-display mt-3 max-w-4xl text-5xl leading-[0.92] text-[#f2f5ff] sm:text-6xl md:text-7xl">
         {title}
-      </h2>
-
+      </h1>
       {description && (
-        <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-400">
+        <p className={`mt-5 max-w-3xl text-base leading-7 text-[#9ba9c0] ${align === "center" ? "mx-auto" : ""}`}>
           {description}
         </p>
       )}
-    </motion.div>
+    </motion.header>
   );
 }
 

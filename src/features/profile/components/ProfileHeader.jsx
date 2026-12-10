@@ -1,65 +1,44 @@
-import { motion } from "framer-motion";
+function ProfileHeader({ profile, user, onEdit }) {
+  const name = profile?.username || user?.user_metadata?.full_name || "SQS member";
+  const avatar = profile?.avatar || user?.user_metadata?.avatar_url;
+  const initials = name.trim().slice(0, 1).toUpperCase() || "S";
 
-function ProfileHeader() {
   return (
-    <section className="overflow-hidden rounded-3xl border border-cyan-500/20 bg-white/5 backdrop-blur-xl">
-
-      {/* Banner */}
-
-      <div className="relative h-72 bg-gradient-to-r from-cyan-500 via-blue-600 to-purple-600">
-
-        <div className="absolute inset-0 bg-black/25" />
-
+    <section className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03]">
+      <div className="relative h-36 bg-gradient-to-r from-sky-500/25 via-blue-600/15 to-transparent sm:h-48">
+        <div className="absolute inset-0 bg-gradient-to-t from-[#080b12]/50 to-transparent" />
       </div>
-
-      {/* Profile Content */}
-
-      <div className="relative px-8 pb-8">
-
-        {/* Avatar */}
-
-        <motion.div
-          initial={{ scale: 0.8 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 0.4 }}
-          className="-mt-20 h-40 w-40 overflow-hidden rounded-full border-4 border-[#05070D] bg-slate-800 shadow-2xl"
-        >
-          <img
-            src="https://i.pravatar.cc/300"
-            alt="Avatar"
-            className="h-full w-full object-cover"
-          />
-        </motion.div>
-
-        {/* User Info */}
-
-        <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-
-          <div>
-
-            <h1 className="text-5xl font-bold text-white">
-              Charan
-            </h1>
-
-            <p className="mt-2 text-cyan-400">
-              @charan
-            </p>
-
-            <p className="mt-5 max-w-2xl text-slate-300">
-              Passionate Mech Arena player, developer, and founder of the
-              Square Squad Community.
-            </p>
-
+      <div className="relative px-5 pb-6 sm:px-8 sm:pb-8">
+        <div className="-mt-14 flex flex-col gap-5 sm:-mt-16 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex min-w-0 items-end gap-4">
+            {avatar ? (
+              <img
+                src={avatar}
+                alt=""
+                className="h-24 w-24 shrink-0 rounded-full border-4 border-[#080b12] bg-slate-800 object-cover shadow-xl sm:h-28 sm:w-28"
+              />
+            ) : (
+              <span aria-hidden="true" className="flex h-24 w-24 shrink-0 items-center justify-center rounded-full border-4 border-[#080b12] bg-sky-300/15 text-3xl font-bold text-sky-100 shadow-xl sm:h-28 sm:w-28">
+                {initials}
+              </span>
+            )}
+            <div className="min-w-0 pb-1">
+              <h1 className="break-words text-2xl font-bold text-white sm:text-3xl">{name}</h1>
+              {profile?.ign && <p className="mt-1 truncate text-sky-200">{profile.ign}</p>}
+            </div>
           </div>
-
-          <button className="rounded-xl bg-cyan-500 px-6 py-3 font-semibold text-black transition hover:bg-cyan-400">
-            Edit Profile
-          </button>
-
+          {onEdit && (
+            <button
+              type="button"
+              onClick={onEdit}
+              className="w-full rounded-xl bg-sky-300 px-5 py-3 font-semibold text-slate-950 transition hover:bg-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-100 sm:w-auto"
+            >
+              Edit profile
+            </button>
+          )}
         </div>
-
+        {profile?.bio && <p className="mt-5 max-w-3xl leading-7 text-slate-300">{profile.bio}</p>}
       </div>
-
     </section>
   );
 }

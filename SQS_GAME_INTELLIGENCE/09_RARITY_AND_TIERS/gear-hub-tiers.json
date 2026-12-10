@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "gear-hub-tier-1",
+      "name": "Tier 1",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 1,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Start tier",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": 0,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "gear-hub-tier-2",
+      "name": "Tier 2",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 2,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 1",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-3",
+      "name": "Tier 3",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 3,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 2",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-4",
+      "name": "Tier 4",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 4,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-5",
+      "name": "Tier 5",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 5,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 4",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-6",
+      "name": "Tier 6",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 6,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 5",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-7",
+      "name": "Tier 7",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 7,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 6",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "gear-hub-tier-8",
+      "name": "Tier 8",
+      "entityType": "gearHubTier",
+      "fields": {
+        "tierNumber": {
+          "value": 8,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "unlockOrder": {
+          "value": "Sequential unlock after Tier 7",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-market"
+          ]
+        },
+        "requiredTierStars": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "support-market"
+          ],
+          "notes": "Exact threshold not present in the inspected official article."
+        }
+      },
+      "sources": [
+        "support-market"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

@@ -1,54 +1,48 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { collection, getDocs } from "firebase/firestore";
 
 import { db } from "../../firebase/firebase";
 
 function Dashboard() {
-  const [stats, setStats] = useState({
-    members: 0,
-    clans: 0,
-    events: 0,
-    news: 0,
-    rewards: 0,
-    gallery: 0,
-  });
+  const [stats, setStats] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
 
-  useEffect(() => {
-    loadStats();
+  const loadStats = useCallback(async () => {
+    setLoading(true);
+    setError(false);
+    try {
+      const [members, clans, events, news, rewards, gallery] = await Promise.all([
+        getDocs(collection(db, "members")),
+        getDocs(collection(db, "clans")),
+        getDocs(collection(db, "events")),
+        getDocs(collection(db, "news")),
+        getDocs(collection(db, "rewards")),
+        getDocs(collection(db, "gallery")),
+      ]);
+      setStats({
+        members: members.size,
+        clans: clans.size,
+        events: events.size,
+        news: news.size,
+        rewards: rewards.size,
+        gallery: gallery.size,
+      });
+    } catch (loadError) {
+      console.error("Unable to load admin dashboard totals.", loadError);
+      setError(true);
+    } finally {
+      setLoading(false);
+    }
   }, []);
 
-  const loadStats = async () => {
-    const [
-      members,
-      clans,
-      events,
-      news,
-      rewards,
-      gallery,
-    ] = await Promise.all([
-      getDocs(collection(db, "members")),
-      getDocs(collection(db, "clans")),
-      getDocs(collection(db, "events")),
-      getDocs(collection(db, "news")),
-      getDocs(collection(db, "rewards")),
-      getDocs(collection(db, "gallery")),
-    ]);
-
-    setStats({
-      members: members.size,
-      clans: clans.size,
-      events: events.size,
-      news: news.size,
-      rewards: rewards.size,
-      gallery: gallery.size,
-    });
-  };
+  useEffect(() => { loadStats(); }, [loadStats]);
 
   const cards = [
     {
       title: "Members",
       value: stats.members,
-      color: "from-cyan-500 to-blue-500",
+      color: "from-sky-500 to-blue-500",
     },
     {
       title: "Clans",
@@ -84,7 +78,14 @@ function Dashboard() {
         Dashboard
       </h1>
 
-      <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+      {loading && <p role="status" className="text-slate-300">Loading dashboard totals…</p>}
+      {!loading && error && (
+        <div className="rounded-2xl border border-red-300/20 p-6">
+          <p role="alert" className="text-red-200">Dashboard totals could not be loaded.</p>
+          <button type="button" onClick={loadStats} className="mt-4 rounded-lg border border-white/20 px-4 py-2 text-white">Try again</button>
+        </div>
+      )}
+      {!loading && !error && stats && <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
 
         {cards.map((card) => (
 
@@ -92,7 +93,7 @@ function Dashboard() {
             key={card.title}
             className={`rounded-3xl bg-gradient-to-br ${card.color} p-[1px]`}
           >
-            <div className="rounded-3xl bg-[#070B14] p-8">
+            <div className="rounded-3xl bg-[#080b12] p-8">
 
               <h2 className="text-lg text-slate-400">
                 {card.title}
@@ -107,7 +108,7 @@ function Dashboard() {
 
         ))}
 
-      </div>
+      </div>}
 
     </div>
   );

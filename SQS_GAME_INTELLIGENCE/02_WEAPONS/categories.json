@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "weapon-type-1",
+      "name": "Assault",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Assault",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-2",
+      "name": "Missile",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Missile",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-3",
+      "name": "Beam",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Beam",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-4",
+      "name": "Close Quarters",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Close Quarters",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-5",
+      "name": "Sniper",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Sniper",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-6",
+      "name": "Guided",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Guided",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-7",
+      "name": "Artillery",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Artillery",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-8",
+      "name": "Heavy Duty",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Heavy Duty",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "weapon-type-9",
+      "name": "Barrage",
+      "entityType": "weaponCategory",
+      "fields": {
+        "classification": {
+          "value": "Barrage",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-gg"
+          ]
+        }
+      },
+      "sources": [
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    }
+  ]
+}

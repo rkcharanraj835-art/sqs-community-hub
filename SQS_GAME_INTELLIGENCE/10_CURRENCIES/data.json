@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "currency-a-coins",
+      "name": "A-Coins",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to buy gear and Pilots, rank up Mechs and Weapons, buy resources, upgrade Pilot levels without XP, buy Implants and refresh their Shop list, open Event Crates, and change nickname.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Shop, Progress Path, Tournaments, Crates, Fortune Vaults, Objectives, Events, Battle Pass, Referral Program and Achievements.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-credits",
+      "name": "Credits",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to buy Mechs, Weapons and Pilots, upgrade Mech and Weapon Levels, buy Blueprints and Implants, and open Event Crates.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Daily Login Program, Progress Path, Tournaments, Crates, Objectives, Shop, Fortune Vaults, Events, Achievements, Referral Program and sponsored videos.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-blueprints",
+      "name": "Blueprints",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to upgrade Mech and Weapon Levels. Each Blueprint is associated with a specific Mech or Weapon.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Crates, Daily Login Program, Shop, Events, Battle Pass and sponsored videos.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-pilot-marks",
+      "name": "Pilot Marks",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to increase Pilot rank.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Shop, Pilot Daily Objectives, Events, Event Crates and Battle Pass.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-implant-parts",
+      "name": "Implant Parts",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to upgrade Implant rank.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Implant scrapping/removal, Shop, Events, Event Crates and Battle Pass.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-basic-mod-parts",
+      "name": "Basic Mod Parts",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Upgrade Mod levels 1 and 2.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ]
+        },
+        "acquisition": {
+          "value": "Events and Shop.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ]
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-elite-mod-parts",
+      "name": "Elite Mod Parts",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Upgrade Mod levels 3 through 5.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ]
+        },
+        "acquisition": {
+          "value": "Events and Shop.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ]
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-fortune-keys",
+      "name": "Fortune Keys",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to open Fortune Vaults.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Tournaments, Events, Weekly Objectives, Event Crates, Achievements, Shop and Progress Path.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-event-tokens",
+      "name": "Event Tokens",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Used to open Event Crates in Event Crate Rush.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        },
+        "acquisition": {
+          "value": "Shop and Events.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-currencies"
+          ]
+        }
+      },
+      "sources": [
+        "support-currencies"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-xp",
+      "name": "Experience Points",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Progress Path advancement. Pilot XP also advances Pilot Level.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-progress-path",
+            "support-pilots"
+          ]
+        },
+        "acquisition": {
+          "value": "Battles and Objectives for Progress Path XP; Pilot XP from battles.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-progress-path",
+            "support-pilots"
+          ]
+        }
+      },
+      "sources": [
+        "support-progress-path",
+        "support-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "currency-combat-point-boosters",
+      "name": "Combat Point Boosters",
+      "entityType": "currency",
+      "fields": {
+        "usage": {
+          "value": "Resource included in the Progress Path rewards. Exact use not verified in the inspected guide.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-progress-path"
+          ]
+        },
+        "acquisition": {
+          "value": "Progress Path.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-progress-path"
+          ]
+        }
+      },
+      "sources": [
+        "support-progress-path"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

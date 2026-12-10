@@ -1,0 +1,2179 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "weapon-autocannon",
+      "name": "Autocannon",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-rpg",
+      "name": "RPG",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-thermal-lance",
+      "name": "Thermal Lance",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-plasma-cannon",
+      "name": "Plasma Cannon",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-longarm",
+      "name": "Longarm",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-longarm"
+          ]
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-longarm"
+          ]
+        },
+        "energyVariants": {
+          "value": [
+            {
+              "energyCapacity": 8,
+              "progression": {
+                "R1L1": {
+                  "damagePerMagazine": 15385,
+                  "damagePerShot": 3077
+                },
+                "R2L1": {
+                  "damagePerMagazine": 22305,
+                  "damagePerShot": 4461
+                },
+                "R3L1": {
+                  "damagePerMagazine": 28225,
+                  "damagePerShot": 5645
+                },
+                "R4L1": {
+                  "damagePerMagazine": 35465,
+                  "damagePerShot": 7093
+                },
+                "R5L1": {
+                  "damagePerMagazine": 44280,
+                  "damagePerShot": 8856
+                },
+                "R6L1": {
+                  "damagePerMagazine": 55025,
+                  "damagePerShot": 11005
+                },
+                "R6L7": {
+                  "damagePerMagazine": 63810,
+                  "damagePerShot": 12762
+                }
+              },
+              "fireRateRpm": 19,
+              "magazine": 5,
+              "reloadSeconds": 12,
+              "optimalRange": "75m+",
+              "maxRangeMeters": 180,
+              "projectileSpeed": 700
+            },
+            {
+              "energyCapacity": 10,
+              "progression": {
+                "R1L1": {
+                  "damagePerMagazine": 19240,
+                  "damagePerShot": 3848
+                },
+                "R2L1": {
+                  "damagePerMagazine": 27890,
+                  "damagePerShot": 5587
+                },
+                "R3L1": {
+                  "damagePerMagazine": 35280,
+                  "damagePerShot": 7056
+                },
+                "R4L1": {
+                  "damagePerMagazine": 44320,
+                  "damagePerShot": 8864
+                },
+                "R5L1": {
+                  "damagePerMagazine": 55365,
+                  "damagePerShot": 11073
+                },
+                "R6L1": {
+                  "damagePerMagazine": 68780,
+                  "damagePerShot": 12756
+                },
+                "R6L7": {
+                  "damagePerMagazine": 79770,
+                  "damagePerShot": 15954
+                }
+              },
+              "fireRateRpm": 19,
+              "magazine": 5,
+              "reloadSeconds": 12,
+              "optimalRange": "75m+",
+              "maxRangeMeters": 180,
+              "projectileSpeed": 700
+            },
+            {
+              "energyCapacity": 12,
+              "progression": {
+                "R1L1": {
+                  "damagePerMagazine": 23070,
+                  "damagePerShot": 4614
+                },
+                "R2L1": {
+                  "damagePerMagazine": 33455,
+                  "damagePerShot": 6691
+                },
+                "R3L1": {
+                  "damagePerMagazine": 42345,
+                  "damagePerShot": 8469
+                },
+                "R4L1": {
+                  "damagePerMagazine": 53185,
+                  "damagePerShot": 10637
+                },
+                "R5L1": {
+                  "damagePerMagazine": 66420,
+                  "damagePerShot": 13284
+                },
+                "R6L1": {
+                  "damagePerMagazine": 82540,
+                  "damagePerShot": 16508
+                },
+                "R6L7": {
+                  "damagePerMagazine": 95720,
+                  "damagePerShot": 19144
+                }
+              },
+              "fireRateRpm": 19,
+              "magazine": 5,
+              "reloadSeconds": 12,
+              "optimalRange": "75m+",
+              "maxRangeMeters": 180,
+              "projectileSpeed": 700
+            }
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-longarm"
+          ],
+          "notes": "Rank stat table columns captured as R1 L1, R2 L1, R3 L1, R4 L1, R5 L1, R6 L1, R6 L7 for Longarm 8/10/12. Community-maintained figures, not official verification."
+        },
+        "gearHubTier": {
+          "value": 2,
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "wiki-longarm"
+          ]
+        },
+        "gearHubPrice": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "wiki-longarm"
+          ],
+          "notes": "Wiki page marks GearHub Cost TBA."
+        },
+        "upgradeTransitionCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [
+            "wiki-longarm"
+          ],
+          "notes": "The inspected page exposes item stat progression but no transition-level Credits/Blueprint/A-Coin costs."
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons",
+        "wiki-longarm"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "weapon-shotgun",
+      "name": "Shotgun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-pulse-cannon",
+      "name": "Pulse Cannon",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-fragment-gun",
+      "name": "Fragment Gun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-gauss-rifle",
+      "name": "Gauss Rifle",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-javelin-rack",
+      "name": "Javelin Rack",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-rocket-mortar",
+      "name": "Rocket Mortar",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-fusion-cannon",
+      "name": "Fusion Cannon",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-missile-rack",
+      "name": "Missile Rack",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-voltaic-rpg",
+      "name": "Voltaic RPG",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-stasis-beam",
+      "name": "Stasis Beam",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-ember-gun",
+      "name": "Ember Gun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-quantum-gun",
+      "name": "Quantum Gun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-helix-rack",
+      "name": "Helix Rack",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-cryo-javelin",
+      "name": "Cryo Javelin",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-fuse-mortar",
+      "name": "Fuse Mortar",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-nade-launcher",
+      "name": "Nade Launcher",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-cryo-launcher",
+      "name": "Cryo Launcher",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-carbine",
+      "name": "Carbine",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-viper",
+      "name": "Viper",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-overdriver",
+      "name": "Overdriver",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-oracle",
+      "name": "Oracle",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-disruptor",
+      "name": "Disruptor",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-blast-rpg",
+      "name": "Blast RPG",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-hornet",
+      "name": "Hornet",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-particle-beam",
+      "name": "Particle Beam",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-graviton-beam",
+      "name": "Graviton Beam",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-burrow-beam",
+      "name": "Burrow Beam",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-forum-plarium-com-mech-arena-854-news-43691-rebalance-5th-wave-"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-forum-plarium-com-mech-arena-854-news-43691-rebalance-5th-wave-"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-forum-plarium-com-mech-arena-854-news-43691-rebalance-5th-wave-"
+          ],
+          "notes": null
+        },
+        "verifiedFields": {
+          "value": [
+            "name"
+          ],
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-forum-plarium-com-mech-arena-854-news-43691-rebalance-5th-wave-"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-forum-plarium-com-mech-arena-854-news-43691-rebalance-5th-wave-"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "weapon-compound-beam",
+      "name": "Compound Beam",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-www-youtube-com-watch-v-8kp6a-n-ck0"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-www-youtube-com-watch-v-8kp6a-n-ck0"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-www-youtube-com-watch-v-8kp6a-n-ck0"
+          ],
+          "notes": null
+        },
+        "verifiedFields": {
+          "value": [
+            "name"
+          ],
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-www-youtube-com-watch-v-8kp6a-n-ck0"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-www-youtube-com-watch-v-8kp6a-n-ck0"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "weapon-arc-torrent",
+      "name": "Arc Torrent",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-www-mmobs-com-mech-arena-weapons-arc-torrent-"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-www-mmobs-com-mech-arena-weapons-arc-torrent-"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-www-mmobs-com-mech-arena-weapons-arc-torrent-"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-www-mmobs-com-mech-arena-weapons-arc-torrent-"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-storm-rack",
+      "name": "Storm Rack",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-support-plarium-com-hc-en-us-articles-29727462921244-how-to-"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-support-plarium-com-hc-en-us-articles-29727462921244-how-to-"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-support-plarium-com-hc-en-us-articles-29727462921244-how-to-"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-support-plarium-com-hc-en-us-articles-29727462921244-how-to-"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-repeater",
+      "name": "Repeater",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-howler",
+      "name": "Howler",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-revoker",
+      "name": "Revoker",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-railgun",
+      "name": "Railgun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-em-rifle",
+      "name": "EM Rifle",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-tetra-rifle",
+      "name": "Tetra Rifle",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-disc-launcher",
+      "name": "Disc Launcher",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-savant",
+      "name": "Savant",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-strike-rocket",
+      "name": "Strike Rocket",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-gemini",
+      "name": "Gemini",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-pod-gun",
+      "name": "Pod Gun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-minigun",
+      "name": "Minigun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-chain-gun",
+      "name": "Chain Gun",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-hellfire",
+      "name": "Hellfire",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-dreadshot",
+      "name": "Dreadshot",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-suppressor",
+      "name": "Suppressor",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-weapons"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-weapons"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "weapon-continuum-12",
+      "name": "Continuum 12",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "source-mecharena-support-plarium-com-hc-en-us-articles-29884742867484-what-is"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-pilots-club"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-pilots-club"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "support-pilots-club"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "weapon-bouncecritter",
+      "name": "Bouncecritter",
+      "entityType": "weapon",
+      "fields": {
+        "kind": {
+          "value": "Weapon",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "source-forum-plarium-com-mech-arena-854-news-43755-release-notes-3-460-"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "official-release-3460"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "weapon-skycracker",
+      "name": "Skycracker",
+      "entityType": "weapon",
+      "fields": {
+        "name": {
+          "value": "Skycracker",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        },
+        "officialMechanic": {
+          "value": "Deals area damage on impact and continues damaging enemies within the blast radius for one second.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "official-frosty-faire"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    }
+  ]
+}

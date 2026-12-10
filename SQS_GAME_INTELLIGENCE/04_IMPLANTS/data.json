@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "implant-suppressor-dmg",
+      "name": "Suppressor DMG",
+      "entityType": "implant",
+      "fields": {
+        "associatedEquipment": {
+          "value": "Suppressor",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "implantType": {
+          "value": "damage",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Rare",
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact effect values by level not recorded."
+        },
+        "compatibility": {
+          "value": "Suppressor weapon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "upgradeRequirements": {
+          "value": "Implant Parts",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-implants"
+          ],
+          "notes": null
+        },
+        "upgradeCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact level-by-level costs not captured."
+        }
+      },
+      "sources": [
+        "support-suppressor-guide"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "implant-suppressor-range",
+      "name": "Suppressor Range",
+      "entityType": "implant",
+      "fields": {
+        "associatedEquipment": {
+          "value": "Suppressor",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "implantType": {
+          "value": "range",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Rare",
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact effect values by level not recorded."
+        },
+        "compatibility": {
+          "value": "Suppressor weapon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "upgradeRequirements": {
+          "value": "Implant Parts",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-implants"
+          ],
+          "notes": null
+        },
+        "upgradeCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact level-by-level costs not captured."
+        }
+      },
+      "sources": [
+        "support-suppressor-guide"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "implant-suppressor-radius",
+      "name": "Suppressor Radius",
+      "entityType": "implant",
+      "fields": {
+        "associatedEquipment": {
+          "value": "Suppressor",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "implantType": {
+          "value": "splash radius",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Rare",
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact effect values by level not recorded."
+        },
+        "compatibility": {
+          "value": "Suppressor weapon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "upgradeRequirements": {
+          "value": "Implant Parts",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-implants"
+          ],
+          "notes": null
+        },
+        "upgradeCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact level-by-level costs not captured."
+        }
+      },
+      "sources": [
+        "support-suppressor-guide"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "implant-suppressor-reload",
+      "name": "Suppressor Reload",
+      "entityType": "implant",
+      "fields": {
+        "associatedEquipment": {
+          "value": "Suppressor",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "implantType": {
+          "value": "reload",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Rare",
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact effect values by level not recorded."
+        },
+        "compatibility": {
+          "value": "Suppressor weapon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "upgradeRequirements": {
+          "value": "Implant Parts",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-implants"
+          ],
+          "notes": null
+        },
+        "upgradeCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact level-by-level costs not captured."
+        }
+      },
+      "sources": [
+        "support-suppressor-guide"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "implant-suppressor-damage-drain",
+      "name": "Suppressor Damage Drain %",
+      "entityType": "implant",
+      "fields": {
+        "associatedEquipment": {
+          "value": "Suppressor",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "implantType": {
+          "value": "damage drain effect",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Legendary"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact effect values by level not recorded."
+        },
+        "compatibility": {
+          "value": "Suppressor weapon",
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "support-suppressor-guide"
+          ],
+          "notes": null
+        },
+        "upgradeRequirements": {
+          "value": "Implant Parts",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-implants"
+          ],
+          "notes": null
+        },
+        "upgradeCosts": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Exact level-by-level costs not captured."
+        }
+      },
+      "sources": [
+        "support-suppressor-guide"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

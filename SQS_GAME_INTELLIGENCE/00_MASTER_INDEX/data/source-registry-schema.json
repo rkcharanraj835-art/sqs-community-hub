@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SQS evidence source registry",
+  "type": "object",
+  "required": ["schemaVersion", "checkedAt", "sources"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "checkedAt": { "type": "string", "format": "date" },
+    "sources": { "type": "array", "items": {
+      "type": "object",
+      "required": ["id", "title", "url", "type", "publicationDate", "accessedAt", "gameVersion", "status", "verifiedFields", "notes"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "type": { "type": "string", "minLength": 1 },
+        "publicationDate": { "type": ["string", "null"] },
+        "accessedAt": { "type": "string", "format": "date" },
+        "gameVersion": { "type": ["string", "null"] },
+        "status": { "enum": ["VERIFIED_OFFICIAL", "VERIFIED_COMMUNITY", "PARTIALLY_VERIFIED", "COMMUNITY_REPORTED", "OUTDATED", "UNVERIFIED", "MISSING"] },
+        "verifiedFields": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      }
+    } }
+  }
+}

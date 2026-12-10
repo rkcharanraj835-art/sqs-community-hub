@@ -1,106 +1,52 @@
-import { motion } from "framer-motion";
-import { FaDiscord, FaWhatsapp, FaYoutube } from "react-icons/fa";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { FaDiscord } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
-import GlowButton from "../../../components/buttons/GlowButton";
 import { socials } from "../../../data/socials";
-
-import surge from "../../../assets/images/mechs/surge.png";
 
 function HeroContent() {
   return (
-    <>
-      {/* Left Side */}
-      <motion.div
-        initial={{ opacity: 0, x: -80 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-        className="max-w-2xl"
-      >
-        {/* Badge */}
-        <div className="mb-6 inline-flex items-center rounded-full border border-cyan-400/30 bg-cyan-500/10 px-5 py-2 backdrop-blur-xl">
-          <span className="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-400">
-            ⚡ Official SQS Community
-          </span>
-        </div>
+    <div className="relative z-10 max-w-2xl">
+      <p className="sqs-eyebrow mb-6 flex items-center gap-3">
+        <span className="h-px w-8 bg-sky-300" />
+        Square Squad · Mech Arena
+      </p>
 
-        {/* Heading */}
-        <h1 className="font-orbitron text-5xl font-black uppercase leading-tight text-white md:text-7xl">
-          DOMINATE
-          <br />
+      <h1 className="sqs-display max-w-xl text-[clamp(4.2rem,10vw,8.5rem)] leading-[0.79] text-[#f2f5ff]">
+        Built for
+        <span className="mt-2 block text-sky-300">the next</span>
+        <span className="block">deploy.</span>
+      </h1>
 
-          <span className="bg-gradient-to-r from-cyan-400 via-white to-orange-400 bg-clip-text text-transparent">
-            THE BATTLEFIELD
-          </span>
-        </h1>
+      <p className="mt-8 max-w-lg text-base leading-7 text-[#9ba9c0] sm:text-lg sm:leading-8">
+        Your base for the Square Squad community. Find the clans, meet the pilots,
+        check published events, and connect with SQS.
+      </p>
 
-        {/* Description */}
-        <p className="mt-8 max-w-xl text-lg leading-8 text-slate-300">
-          Welcome to <span className="font-bold text-cyan-400">Square Squad</span>,
-          an elite Mech Arena community where teamwork, strategy and skill decide
-          every battle. Join events, earn rewards, and fight beside the best pilots.
-        </p>
+      <div className="mt-9 flex flex-wrap items-center gap-3">
+        <Link
+          to="/clan"
+          className="group inline-flex min-h-12 items-center gap-3 bg-sky-300 px-5 py-3 text-sm font-bold text-[#080b12] transition hover:bg-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200"
+        >
+          Explore the clans
+          <ArrowUpRight aria-hidden="true" size={17} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+        </Link>
+        <a
+          href={socials.discord}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-12 items-center gap-3 border border-[#f2f5ff]/20 px-5 py-3 text-sm font-semibold text-[#f2f5ff] transition hover:border-sky-300/60 hover:text-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-200"
+        >
+          <FaDiscord aria-hidden="true" />
+          Join the Discord
+        </a>
+      </div>
 
-        {/* Buttons */}
-        <div className="mt-10 flex flex-wrap gap-4">
-
-
-          <GlowButton
-            variant="outline"
-            icon={<FaDiscord />}
-            onClick={() => window.open(socials.discord, "_blank")}
-          >
-            Discord
-          </GlowButton>
-
-          <GlowButton
-            variant="secondary"
-            icon={<FaWhatsapp />}
-            onClick={() => window.open(socials.whatsapp, "_blank")}
-          >
-            WhatsApp
-          </GlowButton>
-
-          <GlowButton
-            variant="ghost"
-            icon={<FaYoutube />}
-            onClick={() => window.open(socials.youtube, "_blank")}
-          >
-            YouTube
-          </GlowButton>
-
-        </div>
-      </motion.div>
-
-      {/* Right Side */}
-      <motion.div
-        initial={{ opacity: 0, x: 80 }}
-        animate={{
-          opacity: 1,
-          x: 0,
-          y: [0, -20, 0],
-        }}
-        transition={{
-          duration: 1,
-          y: {
-            duration: 5,
-            repeat: Infinity,
-            ease: "easeInOut",
-          },
-        }}
-        className="relative flex justify-center"
-      >
-        {/* Glow Behind Mech */}
-        <div className="absolute h-[500px] w-[500px] rounded-full bg-cyan-500/20 blur-[120px]" />
-
-        {/* Mech */}
-        <img
-          src={surge}
-          alt="Surge"
-          draggable="false"
-          className="relative z-10 w-full max-w-xl drop-shadow-[0_0_70px_rgba(0,207,255,0.5)] select-none"
-        />
-      </motion.div>
-    </>
+      <a href="#sqs-operations" className="mt-12 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.17em] text-[#9ba9c0] transition hover:text-sky-200">
+        <ArrowDown aria-hidden="true" size={15} />
+        The operations board
+      </a>
+    </div>
   );
 }
 

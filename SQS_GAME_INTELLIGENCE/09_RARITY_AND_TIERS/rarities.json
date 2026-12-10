@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "rarity-common",
+      "name": "Common",
+      "entityType": "rarity",
+      "fields": {
+        "officialMechWeaponGrade": {
+          "value": "Common",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        },
+        "order": {
+          "value": 1,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        }
+      },
+      "sources": [
+        "support-grade"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "rarity-uncommon",
+      "name": "Uncommon",
+      "entityType": "rarity",
+      "fields": {
+        "officialMechWeaponGrade": {
+          "value": "Uncommon",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        },
+        "order": {
+          "value": 2,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        }
+      },
+      "sources": [
+        "support-grade"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "rarity-rare",
+      "name": "Rare",
+      "entityType": "rarity",
+      "fields": {
+        "officialMechWeaponGrade": {
+          "value": "Rare",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        },
+        "order": {
+          "value": 3,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        }
+      },
+      "sources": [
+        "support-grade"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "rarity-epic",
+      "name": "Epic",
+      "entityType": "rarity",
+      "fields": {
+        "officialMechWeaponGrade": {
+          "value": "Epic",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        },
+        "order": {
+          "value": 4,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        }
+      },
+      "sources": [
+        "support-grade"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "rarity-legendary",
+      "name": "Legendary",
+      "entityType": "rarity",
+      "fields": {
+        "officialMechWeaponGrade": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        },
+        "order": {
+          "value": 5,
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-grade"
+          ]
+        }
+      },
+      "sources": [
+        "support-grade"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    }
+  ]
+}

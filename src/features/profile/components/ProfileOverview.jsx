@@ -1,75 +1,32 @@
-import {
-  FaRobot,
-  FaCrosshairs,
-  FaUsers,
-  FaGlobe,
-  FaCalendarAlt,
-  FaCircle,
-} from "react-icons/fa";
+import { CalendarDays, Gamepad2, ShieldCheck } from "lucide-react";
 
-const items = [
-  {
-    icon: <FaRobot />,
-    label: "Favorite Mech",
-    value: "Outlaw",
-    color: "text-cyan-400",
-  },
-  {
-    icon: <FaCrosshairs />,
-    label: "Favorite Weapon",
-    value: "Railgun 16",
-    color: "text-red-400",
-  },
-  {
-    icon: <FaUsers />,
-    label: "Clan",
-    value: "Square Squad",
-    color: "text-purple-400",
-  },
-  {
-    icon: <FaGlobe />,
-    label: "Country",
-    value: "India",
-    color: "text-green-400",
-  },
-  {
-    icon: <FaCalendarAlt />,
-    label: "Joined",
-    value: "July 2026",
-    color: "text-yellow-400",
-  },
-  {
-    icon: <FaCircle />,
-    label: "Status",
-    value: "Online",
-    color: "text-emerald-400",
-  },
-];
+function ProfileOverview({ profile }) {
+  const joined = profile?.created_at ? new Date(profile.created_at) : null;
+  const joinedLabel = joined && !Number.isNaN(joined.valueOf())
+    ? new Intl.DateTimeFormat(undefined, { month: "long", year: "numeric" }).format(joined)
+    : "Not available";
 
-function ProfileOverview() {
+  const items = [
+    { icon: Gamepad2, label: "In-game name", value: profile?.ign || "Not added" },
+    { icon: ShieldCheck, label: "Community role", value: profile?.role || "Member" },
+    { icon: CalendarDays, label: "Member since", value: joinedLabel },
+  ];
+
   return (
-    <div className="grid gap-5 md:grid-cols-2">
-      {items.map((item) => (
-        <div
-          key={item.label}
-          className="flex items-center gap-4 rounded-2xl border border-cyan-500/10 bg-black/20 p-5"
-        >
-          <div className={`text-2xl ${item.color}`}>
-            {item.icon}
+    <section aria-labelledby="profile-overview-title">
+      <h2 id="profile-overview-title" className="text-xl font-bold text-white">Profile details</h2>
+      <dl className="mt-5 grid gap-4 md:grid-cols-2">
+        {items.map(({ icon: Icon, label, value }) => (
+          <div key={label} className="flex items-start gap-4 rounded-2xl border border-white/10 bg-black/20 p-5">
+            <Icon aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-sky-200" />
+            <div>
+              <dt className="text-sm text-slate-400">{label}</dt>
+              <dd className="mt-1 break-words font-medium text-white">{value}</dd>
+            </div>
           </div>
-
-          <div>
-            <p className="text-sm text-slate-400">
-              {item.label}
-            </p>
-
-            <h3 className="text-lg font-semibold text-white">
-              {item.value}
-            </h3>
-          </div>
-        </div>
-      ))}
-    </div>
+        ))}
+      </dl>
+    </section>
   );
 }
 

@@ -1,0 +1,1762 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "mech-paragon",
+      "name": "Paragon",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-lancer",
+      "name": "Lancer",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-puma",
+      "name": "Puma",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-slingshot",
+      "name": "Slingshot",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-juggernaut",
+      "name": "Juggernaut",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-m-d-",
+      "name": "M.D.",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Uncommon",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-guardian",
+      "name": "Guardian",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-shadow",
+      "name": "Shadow",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-ares",
+      "name": "Ares",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-arachnos",
+      "name": "Arachnos",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-stalker",
+      "name": "Stalker",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-tengu",
+      "name": "Tengu",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-panther",
+      "name": "Panther",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-killshot",
+      "name": "Killshot",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-sentinel",
+      "name": "Sentinel",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-orion",
+      "name": "Orion",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-redeemer",
+      "name": "Redeemer",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-aegis",
+      "name": "Aegis",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-zephyr",
+      "name": "Zephyr",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-cheetah",
+      "name": "Cheetah",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-redox",
+      "name": "Redox",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-surge",
+      "name": "Surge",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-bastion",
+      "name": "Bastion",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-brickhouse",
+      "name": "Brickhouse",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-scorpius",
+      "name": "Scorpius",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-eclipse",
+      "name": "Eclipse",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-vortex",
+      "name": "Vortex",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-hemlock",
+      "name": "Hemlock",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-onyx",
+      "name": "Onyx",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-nomad",
+      "name": "Nomad",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-deathwalker",
+      "name": "Deathwalker",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-solis",
+      "name": "Solis",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-gatecrasher",
+      "name": "Gatecrasher",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-lacewing",
+      "name": "Lacewing",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-blockhorn",
+      "name": "Blockhorn",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-salvor",
+      "name": "Salvor",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-outlaw",
+      "name": "Outlaw",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-mimicker",
+      "name": "Mimicker",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-parasite",
+      "name": "Parasite",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-citadel",
+      "name": "Citadel",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-seeker",
+      "name": "Seeker",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-blizzfrost",
+      "name": "Blizzfrost",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Scout",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-dreadnought",
+      "name": "Dreadnought",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-volti",
+      "name": "Volti",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-silverthorn",
+      "name": "Silverthorn",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "mech-biform",
+      "name": "Biform",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "wiki-gg"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-pilots-club"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Support",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-pilots-club"
+          ],
+          "notes": null
+        },
+        "officialDescription": {
+          "value": "Exclusive Legendary Support Mech",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-pilots-club"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "support-pilots-club",
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mech-fortshell",
+      "name": "Fortshell",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "wiki-gg"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Tank",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "wiki-gg"
+          ],
+          "notes": null
+        },
+        "officialAbilitySummary": {
+          "value": "Vault Shield protects against incoming attacks and grants buffs during and after activation.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "official-frosty-faire",
+        "wiki-gg"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

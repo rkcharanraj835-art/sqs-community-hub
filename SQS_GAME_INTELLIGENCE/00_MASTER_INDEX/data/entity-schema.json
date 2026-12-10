@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sqs.invalid/schemas/entity-v1.json",
+  "title": "SQS intelligence entity envelope",
+  "type": "object",
+  "required": ["id", "name", "entityType", "fields", "sources", "gameVersion", "checkedAt", "status"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "entityType": { "type": "string", "minLength": 1 },
+    "fields": { "type": "object", "additionalProperties": { "type": "object", "required": ["value", "status", "sourceIds"], "properties": { "value": {}, "status": { "enum": ["VERIFIED_OFFICIAL", "VERIFIED_COMMUNITY", "PARTIALLY_VERIFIED", "COMMUNITY_REPORTED", "OUTDATED", "UNVERIFIED", "MISSING"] }, "sourceIds": { "type": "array", "items": { "type": "string" } }, "notes": { "type": ["string", "null"] } } } },
+    "sources": { "type": "array", "items": { "type": "string" } },
+    "gameVersion": { "type": ["string", "null"] },
+    "checkedAt": { "type": "string", "format": "date" },
+    "status": { "enum": ["VERIFIED_OFFICIAL", "VERIFIED_COMMUNITY", "PARTIALLY_VERIFIED", "COMMUNITY_REPORTED", "OUTDATED", "UNVERIFIED", "MISSING"] }
+  },
+  "additionalProperties": false
+}

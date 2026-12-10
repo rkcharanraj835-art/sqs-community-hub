@@ -6,21 +6,25 @@ import rewards from "../../data/rewards";
 
 const rarityColors = {
   Common: "border-gray-500 text-gray-300",
-  Rare: "border-cyan-400 text-cyan-400",
+  Rare: "border-sky-400 text-sky-400",
   Epic: "border-purple-500 text-purple-400",
   Legendary: "border-orange-400 text-orange-400",
 };
 
 function Rewards() {
   return (
-    <main className="min-h-screen bg-[#05070D] py-28">
+    <main className="min-h-screen bg-[#080b12] py-28">
       <div className="mx-auto max-w-7xl px-6">
 
         <SectionHeader
           subtitle="SQS Rewards"
-          title="Unlock Exclusive Rewards"
-          description="Participate in tournaments, contribute to the community, and earn exclusive SQS rewards."
+          title="Community Rewards"
+          description="Examples of recognition and rewards described by Square Squad. Check the related event announcement to confirm current availability and eligibility."
         />
+
+        <p className="mb-8 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm leading-6 text-slate-300">
+          This page does not track tournament wins or reward claims. Eligibility and any prize are confirmed by SQS organizers for each event.
+        </p>
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
 
@@ -38,9 +42,9 @@ function Rewards() {
                 y: -10,
                 scale: 1.03,
               }}
-              className={`rounded-3xl border bg-white/5 backdrop-blur-xl p-8 transition-all duration-300 hover:shadow-[0_0_40px_rgba(0,229,255,0.2)] ${rarityColors[reward.rarity]}`}
+              className={`rounded-xl border bg-[#111827]  p-8 transition-all duration-300 hover:shadow-[0_0_40px_rgba(96,165,250,0.2)] ${rarityColors[reward.rarity]}`}
             >
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10 text-3xl">
+              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-lg bg-white/10 text-3xl">
                 <FaGift />
               </div>
 
@@ -57,7 +61,7 @@ function Rewards() {
                 {reward.description}
               </p>
 
-              <div className="mt-8 rounded-2xl bg-black/20 p-4">
+              <div className="mt-8 rounded-lg bg-black/20 p-4">
                 <p className="text-sm text-slate-300">
                   Requirement
                 </p>

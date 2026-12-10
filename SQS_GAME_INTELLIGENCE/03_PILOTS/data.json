@@ -1,0 +1,1348 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "pilot-red",
+      "name": "Red",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-samson",
+      "name": "Samson",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-mako",
+      "name": "Mako",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-jester",
+      "name": "Jester",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-torchlight",
+      "name": "Torchlight",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-crow",
+      "name": "Crow",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-spark",
+      "name": "Spark",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Rare",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-acantha",
+      "name": "Acantha",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-nova",
+      "name": "Nova",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-yeti",
+      "name": "Yeti",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-g-lock",
+      "name": "G-Lock",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-maverick",
+      "name": "Maverick",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-rosa",
+      "name": "Rosa",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-fei",
+      "name": "Fei",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-case",
+      "name": "Case",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-impulse",
+      "name": "Impulse",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Epic",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-major",
+      "name": "Major",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-sunny",
+      "name": "Sunny",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Assault",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-diesel",
+      "name": "Diesel",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-nicklas",
+      "name": "Nicklas",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-company-plarium-com-en-articles-mech-arena-launches-winter-season-fros"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Missile",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-company-plarium-com-en-articles-mech-arena-launches-winter-season-fros"
+          ],
+          "notes": null
+        },
+        "verifiedFields": {
+          "value": [
+            "name",
+            "rarity"
+          ],
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "source-company-plarium-com-en-articles-mech-arena-launches-winter-season-fros"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "official-frosty-faire"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "pilot-asami",
+      "name": "Asami",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-ingrid",
+      "name": "Ingrid",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Beam",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-myna",
+      "name": "Myna",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-neev",
+      "name": "Neev",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-galvan",
+      "name": "Galvan",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-morpho",
+      "name": "Morpho",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Close Quarters",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-archangel",
+      "name": "Archangel",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-baron",
+      "name": "Baron",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Sniper",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-stefania",
+      "name": "Stefania",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-vox",
+      "name": "Vox",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Guided",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-boar",
+      "name": "Boar",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-targe",
+      "name": "Targe",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Artillery",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-chimera",
+      "name": "Chimera",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-asmodeus",
+      "name": "Asmodeus",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Heavy Duty",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-lodestar",
+      "name": "Lodestar",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+    {
+      "id": "pilot-val",
+      "name": "Val",
+      "entityType": "pilot",
+      "fields": {
+        "kind": {
+          "value": "Pilot",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        },
+        "category": {
+          "value": "Barrage",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-pilots"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-pilots"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    }
+  ]
+}

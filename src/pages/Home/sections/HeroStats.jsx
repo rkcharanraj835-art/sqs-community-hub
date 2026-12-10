@@ -1,76 +1,32 @@
-import { motion } from "framer-motion";
-import {
-  Users,
-  Trophy,
-  Bot,
-  Gift,
-} from "lucide-react";
+import { ArrowUpRight, CalendarDays, Radio, Users, Wrench } from "lucide-react";
+import { Link } from "react-router-dom";
 
-const stats = [
-  {
-    icon: Users,
-    value: "80+",
-    label: "Community Members",
-    color: "text-cyan-400",
-  },
-  {
-    icon: Trophy,
-    value: "25+",
-    label: "Events Hosted",
-    color: "text-orange-400",
-  },
-  {
-    icon: Bot,
-    value: "10",
-    label: "Featured Mechs",
-    color: "text-purple-400",
-  },
-  {
-    icon: Gift,
-    value: "100+",
-    label: "Rewards",
-    color: "text-green-400",
-  },
+const destinations = [
+  { icon: CalendarDays, index: "01", title: "Event desk", note: "Schedules & updates", to: "/events" },
+  { icon: Users, index: "02", title: "Squad roster", note: "Clans & pilots", to: "/gallery" },
+  { icon: Wrench, index: "03", title: "Mech archive", note: "Community resources", to: "/news" },
+  { icon: Radio, index: "04", title: "SQS channels", note: "Creators & community", to: "/community" },
 ];
 
 function HeroStats() {
   return (
-    <div className="grid w-full max-w-lg grid-cols-2 gap-6">
-      {stats.map((stat, index) => {
-        const Icon = stat.icon;
-
-        return (
-          <motion.div
-            key={stat.label}
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: 0.5,
-              delay: index * 0.15,
-            }}
-            whileHover={{
-              y: -8,
-              scale: 1.04,
-            }}
-            className="group rounded-3xl border border-cyan-500/20 bg-white/5 p-6 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400 hover:shadow-[0_0_40px_rgba(0,229,255,0.25)]"
-          >
-            <div
-              className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 ${stat.color}`}
-            >
-              <Icon size={28} />
-            </div>
-
-            <h3 className="font-orbitron text-4xl font-black text-white">
-              {stat.value}
-            </h3>
-
-            <p className="mt-2 text-sm uppercase tracking-wider text-slate-400">
-              {stat.label}
-            </p>
-          </motion.div>
-        );
-      })}
-    </div>
+    <nav aria-label="Explore SQS" className="grid border-t border-[#f2f5ff]/15 sm:grid-cols-2 lg:grid-cols-4">
+      {destinations.map(({ icon: Icon, index, title, note, to }) => (
+        <Link
+          key={to}
+          to={to}
+          className="group flex min-h-24 items-center gap-4 border-b border-[#f2f5ff]/15 px-4 py-4 transition hover:bg-white/[0.035] focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300 sm:px-5 lg:border-b-0 lg:border-r lg:last:border-r-0"
+        >
+          <span className="sqs-eyebrow self-start pt-1 text-[0.65rem]">{index}</span>
+          <Icon aria-hidden="true" className="h-5 w-5 shrink-0 text-sky-300" />
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold text-[#f2f5ff]">{title}</span>
+            <span className="mt-1 block text-xs text-[#9ba9c0]">{note}</span>
+          </span>
+          <ArrowUpRight aria-hidden="true" size={16} className="text-[#7b8478] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-sky-200" />
+        </Link>
+      ))}
+    </nav>
   );
 }
 

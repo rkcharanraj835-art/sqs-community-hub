@@ -36,7 +36,59 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   </url>
 
   <url>
-    <loc>https://sqs-community-hub.vercel.app/contact</loc>
+    <loc>https://sqs-community-hub.vercel.app/clan</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/intel</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/planner</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/database</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/calculators</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/mechs</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/weapons</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/pilots</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/implants</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/mods</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/maps</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/game-modes</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/skins</loc>
+  </url>
+
+  <url>
+    <loc>https://sqs-community-hub.vercel.app/currencies</loc>
   </url>
 
 </urlset>

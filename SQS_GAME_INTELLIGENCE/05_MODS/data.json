@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "mod-blockade",
+      "name": "Blockade",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot A",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Single-layered elliptical front-facing shield",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot A; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-blockade-ml",
+      "name": "Blockade ML",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot A",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Multi-layer elliptical front-facing shield",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot A; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-perimeter",
+      "name": "Perimeter",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot A",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Single-layered ring-shaped shield",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot A; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-perimeter-ml",
+      "name": "Perimeter ML",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot A",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Multi-layer ring-shaped shield",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot A; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-canopy",
+      "name": "Canopy",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot B",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Single-layer overhead shield",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot B; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-hardened-hull",
+      "name": "Hardened Hull",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot C",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Adds Mech HP",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot C; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "mod-galvanic-hull",
+      "name": "Galvanic Hull",
+      "entityType": "mod",
+      "fields": {
+        "modType": {
+          "value": "Slot D",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "description": {
+          "value": "Adds HP and absorbs bonus damage from side/back hits and double damage",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": [
+            "Epic",
+            "Legendary"
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "accessRequirement": {
+          "value": "Mech Rank 3",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelProgression": {
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "levelEffects": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Per-level values are not provided in the source record."
+        },
+        "modPartsRequirements": {
+          "value": {
+            "levels1to2": "Basic Mod Parts",
+            "levels3to5": "Elite Mod Parts",
+            "exactCounts": null
+          },
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "compatibility": {
+          "value": "Mech Slot D; exact item slot compatibility",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-mods"
+          ],
+          "notes": null
+        },
+        "healthOrProtectionStatistics": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official page defines effect but not a complete numerical level table."
+        }
+      },
+      "sources": [
+        "support-mods"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

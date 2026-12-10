@@ -3,10 +3,10 @@ import Footer from "./Footer";
 
 function Layout({ children }) {
   return (
-    <div className="min-h-screen bg-[#07090F] text-white overflow-x-hidden">
+    <div className="min-h-screen bg-[#080b12] text-white overflow-x-hidden">
       <Navbar />
 
-      <main className="pt-20">
+      <main>
         {children}
       </main>
 

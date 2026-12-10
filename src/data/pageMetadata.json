@@ -1,0 +1,90 @@
+{
+  "/": {
+    "title": "SQS Community Hub | Square Squad Mech Arena Community",
+    "description": "Square Squad (SQS) is a Mech Arena gaming community. Explore our clans, events, creators, rewards, and community resources."
+  },
+  "/about": {
+    "title": "About Square Squad | SQS Community Hub",
+    "description": "Learn about Square Squad, our Mech Arena community, clans, and the players who make SQS."
+  },
+  "/events": {
+    "title": "Mech Arena Events | SQS Community Hub",
+    "description": "See community events and tournament information published by Square Squad (SQS)."
+  },
+  "/rewards": {
+    "title": "Community Rewards | SQS Community Hub",
+    "description": "Explore reward examples and recognition described by the Square Squad Mech Arena community."
+  },
+  "/community": {
+    "title": "Join Square Squad | SQS Community Hub",
+    "description": "Find official Square Squad community links, updates, and community guidelines."
+  },
+  "/gallery": {
+    "title": "Meet the SQS Squad | SQS Community Hub",
+    "description": "Meet the members and creators featured by the Square Squad Mech Arena community."
+  },
+  "/videos": {
+    "title": "SQS Creator Hub | Mech Arena Videos",
+    "description": "Visit Square Squad creators for Mech Arena gameplay, community events, and guides."
+  },
+  "/news": {
+    "title": "Mech Arena Resources | SQS Community Hub",
+    "description": "Browse Mech Arena resources and the community's mech and skin collection."
+  },
+  "/clan": {
+    "title": "SQS Clans | Square Squad Mech Arena",
+    "description": "Explore the Square Squad clans and their public Mech Arena roster information."
+  },
+  "/intel": {
+    "title": "Mech Arena Game Index | SQS Game Intelligence",
+    "description": "Search community-sourced Mechs, Weapons and Pilots, compare records, explore documented modes, and read official Mech Arena updates."
+  },
+  "/planner": {
+    "title": "Mech Arena Loadout Planner | SQS Community Hub",
+    "description": "Build a Mech Arena loadout, validate weapon energy use, save plans locally, and share a configuration link."
+  },
+  "/database": {
+    "title": "Mech Arena Database | SQS Game Intelligence",
+    "description": "Browse sourced Mechs, Weapons, Pilots, game modes, and progression records with evidence status."
+  },
+  "/calculators": {
+    "title": "Upgrade Calculators | SQS Game Intelligence",
+    "description": "Plan Mech Arena upgrades with transition-level source evidence and explicit missing cost data."
+  },
+  "/mechs": {
+    "title": "Mech Database | SQS Game Intelligence",
+    "description": "Search Mech Arena Mech records, compare stats, inspect sources, and identify missing research."
+  },
+  "/weapons": {
+    "title": "Weapon Database | SQS Game Intelligence",
+    "description": "Search Mech Arena Weapon records, compare details, inspect sources, and review evidence status."
+  },
+  "/pilots": {
+    "title": "Pilot Database | SQS Game Intelligence",
+    "description": "Browse Mech Arena Pilots and inspect sourced abilities, rarity, progression, and evidence."
+  },
+  "/implants": {
+    "title": "Implant Database | SQS Game Intelligence",
+    "description": "Browse sourced Mech Arena Implant records and report known information gaps."
+  },
+  "/mods": {
+    "title": "Mod Database | SQS Game Intelligence",
+    "description": "Browse Mech Arena Mod records, sourced mechanics, and remaining data gaps."
+  },
+  "/maps": {
+    "title": "Map Database | SQS Game Intelligence",
+    "description": "Explore Mech Arena maps with sourced layouts, objectives, and tactical information."
+  },
+  "/game-modes": {
+    "title": "Game Modes | SQS Game Intelligence",
+    "description": "Browse Mech Arena game modes, rules, availability, and sources."
+  },
+  "/skins": {
+    "title": "Skins & Cosmetics | SQS Game Intelligence",
+    "description": "Browse Mech Arena cosmetics with availability, source references, and artwork."
+  },
+  "/currencies": {
+    "title": "Mech Arena Currencies | SQS Game Intelligence",
+    "description": "Review how Mech Arena resources are used and acquired, with official source references."
+  }
+}

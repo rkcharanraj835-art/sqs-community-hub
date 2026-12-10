@@ -1,79 +1,40 @@
-import { motion } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
 import { FaDiscord, FaWhatsapp, FaYoutube } from "react-icons/fa";
 import { socials } from "../../../data/socials";
 
+const channels = [
+  { label: "Discord", href: socials.discord, icon: FaDiscord },
+  { label: "WhatsApp", href: socials.whatsapp, icon: FaWhatsapp },
+  { label: "YouTube", href: socials.youtube, icon: FaYoutube },
+];
+
 function CommunityCTA() {
   return (
-    <section className="relative overflow-hidden bg-[#04060B] py-28">
-      {/* Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle,rgba(0,229,255,0.08),transparent_70%)]" />
-
-      <div className="relative mx-auto flex max-w-6xl flex-col items-center px-6 text-center">
-        <motion.p
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-sm font-semibold uppercase tracking-[8px] text-cyan-400"
-        >
-          Join The Squad
-        </motion.p>
-
-        <motion.h2
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1 }}
-          viewport={{ once: true }}
-          className="mt-5 text-5xl font-black text-white md:text-6xl"
-        >
-          Become Part of
-          <span className="block bg-gradient-to-r from-cyan-400 to-orange-400 bg-clip-text text-transparent">
-            Square Squad
-          </span>
-        </motion.h2>
-
-        <motion.p
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          viewport={{ once: true }}
-          className="mt-8 max-w-3xl text-lg leading-8 text-slate-400"
-        >
-          Join our official community to participate in tournaments, earn
-          exclusive rewards, meet skilled Mech Arena players, and stay updated
-          with the latest SQS announcements.
-        </motion.p>
-
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.3 }}
-          viewport={{ once: true }}
-          className="mt-12 flex flex-wrap justify-center gap-5"
-        >
-          <button
-            onClick={() => window.open(socials.discord, "_blank")}
-            className="flex items-center gap-3 rounded-2xl bg-[#5865F2] px-8 py-4 font-semibold text-white transition hover:scale-105"
-          >
-            <FaDiscord size={22} />
-            Discord
-          </button>
-
-          <button
-            onClick={() => window.open(socials.whatsapp, "_blank")}
-            className="flex items-center gap-3 rounded-2xl bg-[#25D366] px-8 py-4 font-semibold text-white transition hover:scale-105"
-          >
-            <FaWhatsapp size={22} />
-            WhatsApp
-          </button>
-
-          <button
-            onClick={() => window.open(socials.youtube, "_blank")}
-            className="flex items-center gap-3 rounded-2xl bg-red-600 px-8 py-4 font-semibold text-white transition hover:scale-105"
-          >
-            <FaYoutube size={22} />
-            YouTube
-          </button>
-        </motion.div>
+    <section className="relative overflow-hidden border-y border-white/10 bg-[#0b1020] py-16 text-[#f2f5ff] sm:py-20">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-32 h-96 w-96 rounded-full bg-violet-500/10 blur-3xl" />
+      <div className="relative mx-auto grid max-w-7xl gap-8 px-5 sm:px-8 lg:grid-cols-[1fr_auto] lg:items-end lg:px-10">
+        <div>
+          <p className="sqs-eyebrow">SQS / Comms</p>
+          <h2 className="sqs-display mt-3 text-5xl leading-[0.9] sm:text-7xl">Find your people.</h2>
+          <p className="mt-5 max-w-2xl text-sm leading-6 text-[#9ba9c0] sm:text-base">
+            Choose an official Square Squad channel to connect with the community and follow updates.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-2 lg:justify-end">
+          {channels.map(({ label, href, icon: Icon }) => (
+            <a
+              key={label}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex min-h-12 items-center gap-3 border border-white/15 bg-white/[0.03] px-4 py-3 text-sm font-bold text-[#dbe5fa] transition hover:border-sky-300/40 hover:bg-sky-300/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+            >
+              <Icon aria-hidden="true" size={17} />
+              {label}
+              <ArrowUpRight aria-hidden="true" size={15} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
+          ))}
+        </div>
       </div>
     </section>
   );

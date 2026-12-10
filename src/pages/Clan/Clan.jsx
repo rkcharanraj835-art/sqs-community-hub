@@ -8,9 +8,14 @@ function Clan() {
   const [clans, setClans] = useState([]);
   const [selectedClan, setSelectedClan] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  const [retry, setRetry] = useState(0);
 
   useEffect(() => {
+    let active = true;
     const fetchClans = async () => {
+      setLoading(true);
+      setError("");
       try {
         const querySnapshot = await getDocs(collection(db, "clans"));
 
@@ -19,16 +24,18 @@ function Clan() {
           ...doc.data(),
         }));
 
-        setClans(data);
+        if (active) setClans(data);
       } catch (error) {
-        console.error(error);
+        console.error("Unable to load clan information.", error);
+        if (active) setError("Clan information could not be loaded. Please try again.");
       } finally {
-        setLoading(false);
+        if (active) setLoading(false);
       }
     };
 
     fetchClans();
-  }, []);
+    return () => { active = false; };
+  }, [retry]);
 
   const handleSelectClan = (clan) => {
   window.scrollTo({
@@ -50,16 +57,14 @@ const handleBack = () => {
 
   if (loading) {
   return (
-    <section className="min-h-screen bg-[#070B14] flex items-center justify-center">
-      <h1 className="text-2xl text-white">
-        Loading clans...
-      </h1>
+    <section className="flex min-h-screen items-center justify-center bg-[#080b12]" role="status" aria-live="polite">
+      <p className="text-lg text-slate-200">Loading clans…</p>
     </section>
   );
 }
 
   return (
-    <section className="min-h-screen bg-[#070B14] px-6 py-28">
+    <section className="min-h-screen bg-[#080b12] px-6 py-28">
       <div className="mx-auto max-w-7xl">
 
         {!selectedClan ? (
@@ -72,22 +77,44 @@ const handleBack = () => {
               Choose a clan to view its members.
             </p>
 
-            <div className="grid gap-10 md:grid-cols-2">
+            {error && (
+              <div className="mb-8 rounded-lg border border-red-300/20 bg-red-300/5 p-6 text-center">
+                <p role="alert" className="text-red-200">{error}</p>
+                <button
+                  type="button"
+                  onClick={() => setRetry((value) => value + 1)}
+                  className="mt-4 rounded-xl border border-white/20 px-5 py-2 text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
+                >
+                  Try again
+                </button>
+              </div>
+            )}
+
+            {!error && clans.length === 0 && (
+              <p className="rounded-lg border border-white/10 p-10 text-center text-slate-300">
+                No clan information has been published yet.
+              </p>
+            )}
+
+            {!error && clans.length > 0 && <div className="grid gap-10 md:grid-cols-2">
 
               {clans.map((clan) => (
-                <motion.div
+                <motion.button
+                  type="button"
                   key={clan.name}
                   whileHover={{ y: -8, scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={() => handleSelectClan(clan)}
-                  className="group cursor-pointer overflow-hidden rounded-3xl border border-cyan-500/20 bg-white/5 backdrop-blur-xl transition hover:border-cyan-400 hover:shadow-[0_0_40px_rgba(0,255,255,.25)]"
+                  className="group cursor-pointer overflow-hidden rounded-xl border border-white/10 bg-[#111827] text-left  transition hover:border-sky-400 hover:shadow-[0_0_40px_rgba(96,165,250,.25)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
                 >
                   {/* Image */}
-                  <div className="flex justify-center bg-gradient-to-b from-slate-800 via-slate-900 to-[#070B14] p-8">
+                  <div className="flex justify-center bg-gradient-to-b from-slate-800 via-slate-900 to-[#080b12] p-8">
                     <img
                       src={clan.image}
                       alt={clan.name}
-                      className="max-h-[650px] w-auto rounded-2xl object-contain transition duration-300 group-hover:scale-105"
+                      loading="lazy"
+                      decoding="async"
+                      className="max-h-[650px] w-auto rounded-lg object-contain transition duration-300 group-hover:scale-105"
                     />
                   </div>
 
@@ -97,7 +124,7 @@ const handleBack = () => {
                       {clan.name}
                     </h2>
 
-                    <p className="mt-2 text-lg text-cyan-400">
+                    <p className="mt-2 text-lg text-sky-400">
                       {clan.members.length} Members
                     </p>
 
@@ -105,16 +132,16 @@ const handleBack = () => {
                       Click to view clan members →
                     </p>
                   </div>
-                </motion.div>
+                </motion.button>
               ))}
 
-            </div>
+            </div>}
           </>
         ) : (
           <>
             <button
               onClick={handleBack}
-              className="mb-8 rounded-xl border border-cyan-400 px-5 py-2 text-cyan-400 transition hover:bg-cyan-400 hover:text-black"
+              className="mb-8 rounded-xl border border-sky-400 px-5 py-2 text-sky-400 transition hover:bg-sky-400 hover:text-black"
             >
               ← Back to Clans
             </button>
@@ -123,19 +150,19 @@ const handleBack = () => {
               {selectedClan.name}
             </h1>
 
-            <div className="overflow-x-auto rounded-3xl border border-cyan-500/20 bg-white/5 backdrop-blur-xl">
+            <div className="overflow-x-auto rounded-xl border border-white/10 bg-[#111827] ">
 
   <table className="min-w-[700px] w-full">
 
-                <thead className="bg-cyan-500/10">
+                <thead className="bg-sky-500/10">
                   <tr>
-                    <th className="px-6 py-4 text-left text-cyan-400">#</th>
-                    <th className="px-6 py-4 text-left text-cyan-400">Player</th>
-                    <th className="px-6 py-4 text-left text-cyan-400">Player ID</th>
-                    <th className="px-6 py-4 text-left text-cyan-400">
+                    <th className="px-6 py-4 text-left text-sky-400">#</th>
+                    <th className="px-6 py-4 text-left text-sky-400">Player</th>
+                    <th className="px-6 py-4 text-left text-sky-400">Player ID</th>
+                    <th className="px-6 py-4 text-left text-sky-400">
                       Inventory Power
                     </th>
-                    <th className="px-6 py-4 text-left text-cyan-400">
+                    <th className="px-6 py-4 text-left text-sky-400">
                         Role
                     </th>
                   </tr>
@@ -145,7 +172,7 @@ const handleBack = () => {
                   {selectedClan.members.map((member, index) => (
                     <tr
                       key={member.id}
-                      className="border-t border-white/10 transition hover:bg-white/5"
+                      className="border-t border-white/10 transition hover:bg-[#111827]"
                     >
                       <td className="px-6 py-5 text-white">
                         {index + 1}
@@ -159,12 +186,12 @@ const handleBack = () => {
                         {member.id}
                       </td>
 
-                      <td className="px-6 py-5 font-semibold text-cyan-400">
+                      <td className="px-6 py-5 font-semibold text-sky-400">
                         {member.power.toLocaleString()}
                       </td>
 
                       <td className="px-6 py-5">
-                        <span className="rounded-full bg-cyan-500/10 px-3 py-1 text-sm font-medium text-cyan-400">
+                        <span className="rounded-full bg-sky-500/10 px-3 py-1 text-sm font-medium text-sky-400">
                           {member.role}
                         </span>
                       </td>

@@ -5,98 +5,72 @@ function MemberForm({
   onCancel,
   submitText,
 }) {
+  const fields = [
+    ["ign", "In-game name", true, "text"],
+    ["name", "Display name", false, "text"],
+    ["favoriteMech", "Favorite mech", false, "text"],
+    ["image", "Image URL", false, "url"],
+  ];
+
   return (
-    <div className="mb-8 rounded-2xl border border-cyan-500/20 bg-white/5 p-6">
+    <section className="mb-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6">
 
       <div className="grid gap-4 md:grid-cols-2">
+        {fields.map(([name, label, required, type]) => (
+          <div key={name}>
+            <label htmlFor={`member-${name}`} className="mb-2 block text-sm text-slate-300">{label}</label>
+            <input
+              id={`member-${name}`}
+              type={type}
+              value={member[name]}
+              required={required}
+              maxLength={name === "ign" ? 40 : undefined}
+              onChange={(event) => setMember({ ...member, [name]: event.target.value })}
+              className="w-full rounded-lg border border-white/10 bg-slate-800 p-3 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
+            />
+          </div>
+        ))}
 
-        <input
-          placeholder="IGN"
-          value={member.ign}
-          onChange={(e) =>
-            setMember({
-              ...member,
-              ign: e.target.value,
-            })
-          }
-          className="rounded-lg bg-slate-800 p-3 text-white outline-none"
-        />
-
-        <input
-          placeholder="Real Name"
-          value={member.name}
-          onChange={(e) =>
-            setMember({
-              ...member,
-              name: e.target.value,
-            })
-          }
-          className="rounded-lg bg-slate-800 p-3 text-white outline-none"
-        />
-
-        <input
-          placeholder="Favorite Mech"
-          value={member.favoriteMech}
-          onChange={(e) =>
-            setMember({
-              ...member,
-              favoriteMech: e.target.value,
-            })
-          }
-          className="rounded-lg bg-slate-800 p-3 text-white outline-none"
-        />
-
-        <input
-          placeholder="Image URL"
-          value={member.image}
-          onChange={(e) =>
-            setMember({
-              ...member,
-              image: e.target.value,
-            })
-          }
-          className="rounded-lg bg-slate-800 p-3 text-white outline-none"
-        />
-
-        <select
-          value={member.role}
-          onChange={(e) =>
-            setMember({
-              ...member,
-              role: e.target.value,
-            })
-          }
-          className="rounded-lg bg-slate-800 p-3 text-white"
-        >
+        <div>
+          <label htmlFor="member-role" className="mb-2 block text-sm text-slate-300">Community role</label>
+          <select
+            id="member-role"
+            value={member.role}
+            onChange={(e) => setMember({ ...member, role: e.target.value })}
+            className="w-full rounded-lg border border-white/10 bg-slate-800 p-3 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
+          >
           <option>Leader</option>
           <option>SQS_Moderator</option>
           <option>Discord_Developer</option>
           <option>Web_Developer</option>
           <option>Elite</option>
           <option>Member</option>
-        </select>
+          </select>
+        </div>
 
       </div>
 
       <div className="mt-6 flex gap-3">
 
         <button
+          type="button"
           onClick={onSubmit}
-          className="rounded-xl bg-green-500 px-6 py-3 font-bold text-black"
+          className="rounded-xl bg-sky-300 px-6 py-3 font-bold text-slate-950 hover:bg-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-100"
         >
           {submitText}
         </button>
 
         <button
+          type="button"
           onClick={onCancel}
-          className="rounded-xl bg-red-500 px-6 py-3 font-bold text-white"
+          className="rounded-xl border border-white/20 px-6 py-3 font-semibold text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
         >
           Cancel
         </button>
 
       </div>
 
-    </div>
+    </section>
   );
 }
 

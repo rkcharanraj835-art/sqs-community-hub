@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-12-10T17:09:15.761Z",
+  "totalRecords": 240,
+  "recordsByEntity": {
+    "mech": 47,
+    "weaponCategory": 9,
+    "weapon": 54,
+    "pilot": 36,
+    "implant": 5,
+    "mod": 7,
+    "map": 48,
+    "gameMode": 6,
+    "gearHubTier": 8,
+    "rarity": 5,
+    "currency": 11,
+    "skin": 1,
+    "gameUpdate": 3
+  },
+  "verificationByEntity": {
+    "mech": {
+      "COMMUNITY_REPORTED": 45,
+      "PARTIALLY_VERIFIED": 2
+    },
+    "weaponCategory": {
+      "VERIFIED_COMMUNITY": 9
+    },
+    "weapon": {
+      "COMMUNITY_REPORTED": 48,
+      "PARTIALLY_VERIFIED": 3,
+      "VERIFIED_OFFICIAL": 3
+    },
+    "pilot": {
+      "COMMUNITY_REPORTED": 35,
+      "PARTIALLY_VERIFIED": 1
+    },
+    "implant": {
+      "PARTIALLY_VERIFIED": 5
+    },
+    "mod": {
+      "PARTIALLY_VERIFIED": 7
+    },
+    "map": {
+      "VERIFIED_COMMUNITY": 45,
+      "PARTIALLY_VERIFIED": 3
+    },
+    "gameMode": {
+      "PARTIALLY_VERIFIED": 6
+    },
+    "gearHubTier": {
+      "VERIFIED_OFFICIAL": 1,
+      "PARTIALLY_VERIFIED": 7
+    },
+    "rarity": {
+      "VERIFIED_OFFICIAL": 5
+    },
+    "currency": {
+      "VERIFIED_OFFICIAL": 10,
+      "PARTIALLY_VERIFIED": 1
+    },
+    "skin": {
+      "PARTIALLY_VERIFIED": 1
+    },
+    "gameUpdate": {
+      "VERIFIED_OFFICIAL": 3
+    }
+  },
+  "byStatus": {
+    "COMMUNITY_REPORTED": 128,
+    "PARTIALLY_VERIFIED": 36,
+    "VERIFIED_COMMUNITY": 54,
+    "VERIFIED_OFFICIAL": 22
+  },
+  "recordVerificationPercent": 31.7,
+  "totalFieldEvidence": 1022,
+  "fieldsByStatus": {
+    "COMMUNITY_REPORTED": 388,
+    "VERIFIED_OFFICIAL": 137,
+    "VERIFIED_COMMUNITY": 81,
+    "MISSING": 368,
+    "PARTIALLY_VERIFIED": 20,
+    "UNVERIFIED": 28
+  },
+  "fieldVerificationPercent": 21.3,
+  "sourceCount": 40,
+  "exactUpgradeTransitions": 0,
+  "missingUpgradeProgressions": 149,
+  "missingByEntity": {
+    "mech": {
+      "records": 47,
+      "missingFields": {
+        "energyCapacity": 47,
+        "health": 47,
+        "speed": 47,
+        "weaponSlots": 47,
+        "ability": 47
+      }
+    },
+    "weapon": {
+      "records": 54,
+      "missingFields": {
+        "energyCapacity": 54,
+        "damagePerShot": 54,
+        "magazine": 54,
+        "reloadSeconds": 54,
+        "optimalRange": 54,
+        "maxRange": 54
+      }
+    },
+    "pilot": {
+      "records": 36,
+      "missingFields": {
+        "ability": 36,
+        "implantSlots": 36,
+        "rankProgression": 36,
+        "levelProgression": 36
+      }
+    },
+    "implant": {
+      "records": 5,
+      "missingFields": {
+        "levelProgression": 5
+      }
+    },
+    "mod": {
+      "records": 7,
+      "missingFields": {
+        "levelEffects": 7,
+        "healthOrProtectionStatistics": 7
+      }
+    },
+    "map": {
+      "records": 48,
+      "missingFields": {
+        "environment": 45,
+        "objectives": 48,
+        "tacticalNotes": 48
+      }
+    },
+    "gameMode": {
+      "records": 6,
+      "missingFields": {
+        "description": 6,
+        "rules": 6,
+        "playerCount": 6,
+        "maps": 6
+      }
+    },
+    "skin": {
+      "records": 1,
+      "missingFields": {
+        "acquisition": 1
+      }
+    }
+  },
+  "invalidNumericValues": [],
+  "errors": [
+    "map-arboretum.availableModes: verified field has no direct source"
+  ],
+  "warnings": []
+}

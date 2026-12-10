@@ -1,0 +1,150 @@
+id,entityType,itemId,itemName,energyCapacity,fromRank,fromLevel,toRank,toLevel,credits,blueprints,aCoins,pilotMarks,implantParts,basicModParts,eliteModParts,otherResources,status,sourceIds,checkedAt,reason
+missing-mech-mech-paragon,mech,mech-paragon,Paragon,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-lancer,mech,mech-lancer,Lancer,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-puma,mech,mech-puma,Puma,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-slingshot,mech,mech-slingshot,Slingshot,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-juggernaut,mech,mech-juggernaut,Juggernaut,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-m-d-,mech,mech-m-d-,M.D.,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-guardian,mech,mech-guardian,Guardian,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-shadow,mech,mech-shadow,Shadow,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-ares,mech,mech-ares,Ares,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-arachnos,mech,mech-arachnos,Arachnos,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-stalker,mech,mech-stalker,Stalker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-tengu,mech,mech-tengu,Tengu,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-panther,mech,mech-panther,Panther,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-killshot,mech,mech-killshot,Killshot,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-sentinel,mech,mech-sentinel,Sentinel,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-orion,mech,mech-orion,Orion,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-redeemer,mech,mech-redeemer,Redeemer,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-aegis,mech,mech-aegis,Aegis,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-zephyr,mech,mech-zephyr,Zephyr,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-cheetah,mech,mech-cheetah,Cheetah,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-redox,mech,mech-redox,Redox,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-surge,mech,mech-surge,Surge,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-bastion,mech,mech-bastion,Bastion,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-brickhouse,mech,mech-brickhouse,Brickhouse,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-scorpius,mech,mech-scorpius,Scorpius,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-eclipse,mech,mech-eclipse,Eclipse,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-vortex,mech,mech-vortex,Vortex,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-hemlock,mech,mech-hemlock,Hemlock,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-onyx,mech,mech-onyx,Onyx,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-nomad,mech,mech-nomad,Nomad,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-deathwalker,mech,mech-deathwalker,Deathwalker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-solis,mech,mech-solis,Solis,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-gatecrasher,mech,mech-gatecrasher,Gatecrasher,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-lacewing,mech,mech-lacewing,Lacewing,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-blockhorn,mech,mech-blockhorn,Blockhorn,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-salvor,mech,mech-salvor,Salvor,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-outlaw,mech,mech-outlaw,Outlaw,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-mimicker,mech,mech-mimicker,Mimicker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-parasite,mech,mech-parasite,Parasite,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-citadel,mech,mech-citadel,Citadel,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-seeker,mech,mech-seeker,Seeker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-blizzfrost,mech,mech-blizzfrost,Blizzfrost,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-dreadnought,mech,mech-dreadnought,Dreadnought,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-volti,mech,mech-volti,Volti,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-silverthorn,mech,mech-silverthorn,Silverthorn,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-biform,mech,mech-biform,Biform,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-mech-mech-fortshell,mech,mech-fortshell,Fortshell,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mech-specific transition costs have not been verified.
+missing-weapon-weapon-autocannon,weapon,weapon-autocannon,Autocannon,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-rpg,weapon,weapon-rpg,RPG,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-thermal-lance,weapon,weapon-thermal-lance,Thermal Lance,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-plasma-cannon,weapon,weapon-plasma-cannon,Plasma Cannon,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-longarm,weapon,weapon-longarm,Longarm,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-shotgun,weapon,weapon-shotgun,Shotgun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-pulse-cannon,weapon,weapon-pulse-cannon,Pulse Cannon,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-fragment-gun,weapon,weapon-fragment-gun,Fragment Gun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-gauss-rifle,weapon,weapon-gauss-rifle,Gauss Rifle,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-javelin-rack,weapon,weapon-javelin-rack,Javelin Rack,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-rocket-mortar,weapon,weapon-rocket-mortar,Rocket Mortar,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-fusion-cannon,weapon,weapon-fusion-cannon,Fusion Cannon,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-missile-rack,weapon,weapon-missile-rack,Missile Rack,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-voltaic-rpg,weapon,weapon-voltaic-rpg,Voltaic RPG,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-stasis-beam,weapon,weapon-stasis-beam,Stasis Beam,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-ember-gun,weapon,weapon-ember-gun,Ember Gun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-quantum-gun,weapon,weapon-quantum-gun,Quantum Gun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-helix-rack,weapon,weapon-helix-rack,Helix Rack,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-cryo-javelin,weapon,weapon-cryo-javelin,Cryo Javelin,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-fuse-mortar,weapon,weapon-fuse-mortar,Fuse Mortar,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-nade-launcher,weapon,weapon-nade-launcher,Nade Launcher,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-cryo-launcher,weapon,weapon-cryo-launcher,Cryo Launcher,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-carbine,weapon,weapon-carbine,Carbine,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-viper,weapon,weapon-viper,Viper,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-overdriver,weapon,weapon-overdriver,Overdriver,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-oracle,weapon,weapon-oracle,Oracle,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-disruptor,weapon,weapon-disruptor,Disruptor,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-blast-rpg,weapon,weapon-blast-rpg,Blast RPG,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-hornet,weapon,weapon-hornet,Hornet,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-particle-beam,weapon,weapon-particle-beam,Particle Beam,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-graviton-beam,weapon,weapon-graviton-beam,Graviton Beam,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-burrow-beam,weapon,weapon-burrow-beam,Burrow Beam,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-compound-beam,weapon,weapon-compound-beam,Compound Beam,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-arc-torrent,weapon,weapon-arc-torrent,Arc Torrent,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-storm-rack,weapon,weapon-storm-rack,Storm Rack,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-repeater,weapon,weapon-repeater,Repeater,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-howler,weapon,weapon-howler,Howler,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-revoker,weapon,weapon-revoker,Revoker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-railgun,weapon,weapon-railgun,Railgun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-em-rifle,weapon,weapon-em-rifle,EM Rifle,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-tetra-rifle,weapon,weapon-tetra-rifle,Tetra Rifle,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-disc-launcher,weapon,weapon-disc-launcher,Disc Launcher,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-savant,weapon,weapon-savant,Savant,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-strike-rocket,weapon,weapon-strike-rocket,Strike Rocket,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-gemini,weapon,weapon-gemini,Gemini,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-pod-gun,weapon,weapon-pod-gun,Pod Gun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-minigun,weapon,weapon-minigun,Minigun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-chain-gun,weapon,weapon-chain-gun,Chain Gun,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-hellfire,weapon,weapon-hellfire,Hellfire,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-dreadshot,weapon,weapon-dreadshot,Dreadshot,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-suppressor,weapon,weapon-suppressor,Suppressor,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-continuum-12,weapon,weapon-continuum-12,Continuum 12,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-bouncecritter,weapon,weapon-bouncecritter,Bouncecritter,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-weapon-weapon-skycracker,weapon,weapon-skycracker,Skycracker,,,,,,,,,,,,,,MISSING,[],2026-12-10,Exact costs must be researched per weapon energy variant; applicable variant and cost values are not captured.
+missing-pilot-pilot-red,pilot,pilot-red,Red,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-samson,pilot,pilot-samson,Samson,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-mako,pilot,pilot-mako,Mako,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-jester,pilot,pilot-jester,Jester,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-torchlight,pilot,pilot-torchlight,Torchlight,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-crow,pilot,pilot-crow,Crow,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-spark,pilot,pilot-spark,Spark,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-acantha,pilot,pilot-acantha,Acantha,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-nova,pilot,pilot-nova,Nova,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-yeti,pilot,pilot-yeti,Yeti,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-g-lock,pilot,pilot-g-lock,G-Lock,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-maverick,pilot,pilot-maverick,Maverick,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-rosa,pilot,pilot-rosa,Rosa,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-fei,pilot,pilot-fei,Fei,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-case,pilot,pilot-case,Case,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-impulse,pilot,pilot-impulse,Impulse,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-major,pilot,pilot-major,Major,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-sunny,pilot,pilot-sunny,Sunny,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-diesel,pilot,pilot-diesel,Diesel,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-nicklas,pilot,pilot-nicklas,Nicklas,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-asami,pilot,pilot-asami,Asami,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-ingrid,pilot,pilot-ingrid,Ingrid,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-myna,pilot,pilot-myna,Myna,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-neev,pilot,pilot-neev,Neev,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-galvan,pilot,pilot-galvan,Galvan,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-morpho,pilot,pilot-morpho,Morpho,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-archangel,pilot,pilot-archangel,Archangel,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-baron,pilot,pilot-baron,Baron,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-stefania,pilot,pilot-stefania,Stefania,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-vox,pilot,pilot-vox,Vox,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-boar,pilot,pilot-boar,Boar,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-targe,pilot,pilot-targe,Targe,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-chimera,pilot,pilot-chimera,Chimera,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-asmodeus,pilot,pilot-asmodeus,Asmodeus,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-lodestar,pilot,pilot-lodestar,Lodestar,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-pilot-pilot-val,pilot,pilot-val,Val,,,,,,,,,,,,,,MISSING,[],2026-12-10,Pilot-specific progression costs have not been verified.
+missing-implant-implant-suppressor-dmg,implant,implant-suppressor-dmg,Suppressor DMG,,,,,,,,,,,,,,MISSING,[],2026-12-10,Implant-specific level costs have not been verified.
+missing-implant-implant-suppressor-range,implant,implant-suppressor-range,Suppressor Range,,,,,,,,,,,,,,MISSING,[],2026-12-10,Implant-specific level costs have not been verified.
+missing-implant-implant-suppressor-radius,implant,implant-suppressor-radius,Suppressor Radius,,,,,,,,,,,,,,MISSING,[],2026-12-10,Implant-specific level costs have not been verified.
+missing-implant-implant-suppressor-reload,implant,implant-suppressor-reload,Suppressor Reload,,,,,,,,,,,,,,MISSING,[],2026-12-10,Implant-specific level costs have not been verified.
+missing-implant-implant-suppressor-damage-drain,implant,implant-suppressor-damage-drain,Suppressor Damage Drain %,,,,,,,,,,,,,,MISSING,[],2026-12-10,Implant-specific level costs have not been verified.
+missing-mod-mod-blockade,mod,mod-blockade,Blockade,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-blockade-ml,mod,mod-blockade-ml,Blockade ML,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-perimeter,mod,mod-perimeter,Perimeter,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-perimeter-ml,mod,mod-perimeter-ml,Perimeter ML,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-canopy,mod,mod-canopy,Canopy,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-hardened-hull,mod,mod-hardened-hull,Hardened Hull,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.
+missing-mod-mod-galvanic-hull,mod,mod-galvanic-hull,Galvanic Hull,,,,,,,,,,,,,,MISSING,[],2026-12-10,Mod Parts counts per upgrade level have not been verified.

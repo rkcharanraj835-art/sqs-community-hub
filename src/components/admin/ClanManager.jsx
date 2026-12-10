@@ -7,9 +7,12 @@ import {
 } from "firebase/firestore";
 
 import { db } from "../../firebase/firebase";
+import toast from "react-hot-toast";
 
 function ClanManager() {
   const [clans, setClans] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
 
   const [editing, setEditing] = useState(null);
 
@@ -30,30 +33,35 @@ const [newMember, setNewMember] = useState({
 });
 
   useEffect(() => {
-    loadClans();
+    let active = true;
+    getDocs(collection(db, "clans"))
+      .then((snapshot) => {
+        if (active) setClans(snapshot.docs.map((clanDoc) => ({ id: clanDoc.id, ...clanDoc.data() })));
+      })
+      .catch((error) => {
+        console.error("Unable to load clans in admin.", error);
+        if (active) setLoadError(true);
+        toast.error("Clan records could not be loaded.");
+      })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
   }, []);
-
-  const loadClans = async () => {
-    const snapshot = await getDocs(collection(db, "clans"));
-
-    const data = snapshot.docs.map(doc => ({
-      id: doc.id,
-      ...doc.data(),
-    }));
-
-    setClans(data);
-  };
 
     const saveMember = async (clanId, memberId) => {
   try {
     const clan = clans.find((c) => c.id === clanId);
+    const power = Number(formData.power);
+    if (!clan || formData.power === "" || !Number.isFinite(power) || power < 0) {
+      toast.error("Enter a valid inventory power value.");
+      return;
+    }
 
-    const updatedMembers = clan.members
+    const updatedMembers = (Array.isArray(clan.members) ? clan.members : [])
   .map((member) =>
     member.id === memberId
       ? {
           ...formData,
-          power: Number(formData.power),
+            power,
         }
       : member
   )
@@ -78,6 +86,7 @@ const [newMember, setNewMember] = useState({
     toast.success("Member updated successfully!");
   } catch (err) {
     console.error(err);
+    toast.error("Member update failed. Please try again.");
   }
 };
 
@@ -109,18 +118,26 @@ const deleteMember = async (clanId, memberId) => {
     toast.success("Member deleted!");
   } catch (err) {
     console.error(err);
+    toast.error("Member could not be deleted. Please try again.");
   }
 };
 
 const createMember = async (clanId) => {
   try {
     const clan = clans.find((c) => c.id === clanId);
+    const power = Number(newMember.power);
+    if (!clan || newMember.power === "" || !newMember.name.trim() || !newMember.id.trim() || !Number.isFinite(power) || power < 0) {
+      toast.error("Enter a name, player ID, and valid inventory power.");
+      return;
+    }
 
     const updatedMembers = [
-  ...clan.members,
+  ...(Array.isArray(clan.members) ? clan.members : []),
   {
     ...newMember,
-    power: Number(newMember.power),
+    name: newMember.name.trim(),
+    id: newMember.id.trim(),
+    power,
   },
 ].sort((a, b) => b.power - a.power);
     await updateDoc(doc(db, "clans", clanId), {
@@ -150,21 +167,26 @@ const createMember = async (clanId) => {
     toast.success("Member created successfully!");
   } catch (err) {
     console.error(err);
+    toast.error("Member could not be added. Please try again.");
   }
 };
 
   return (
-    <div className="p-10">
+    <div className="min-w-0 p-5 sm:p-8">
       <h1 className="mb-10 text-4xl font-bold text-white">
         Clan Manager
       </h1>
 
-      {clans.map((clan) => (
+      {loading && <p role="status" className="text-slate-300">Loading clan records…</p>}
+      {!loading && loadError && <p role="alert" className="mb-8 text-red-200">Clan records could not be loaded.</p>}
+      {!loading && !loadError && clans.length === 0 && <p className="mb-8 text-slate-300">No clan records are available.</p>}
+
+      {!loading && !loadError && clans.map((clan) => (
         <div
           key={clan.id}
-          className="mb-10 rounded-2xl border border-cyan-500/20 bg-white/5 p-6"
+          className="mb-10 rounded-2xl border border-sky-500/20 bg-white/5 p-6"
         >
-          <h2 className="mb-5 text-2xl font-bold text-cyan-400">
+          <h2 className="mb-5 text-2xl font-bold text-sky-400">
             {clan.name}
           </h2>
 
@@ -238,10 +260,10 @@ const createMember = async (clanId) => {
           <table className="w-full">
             <thead>
               <tr className="border-b border-white/10 text-left">
-                <th className="py-3 text-cyan-400">Name</th>
-                <th className="py-3 text-cyan-400">Power</th>
-                <th className="py-3 text-cyan-400">Role</th>
-                <th className="py-3 text-cyan-400">Action</th>
+                <th className="py-3 text-sky-400">Name</th>
+                <th className="py-3 text-sky-400">Power</th>
+                <th className="py-3 text-sky-400">Role</th>
+                <th className="py-3 text-sky-400">Action</th>
               </tr>
             </thead>
 
@@ -278,10 +300,10 @@ const createMember = async (clanId) => {
                             power: e.target.value,
                           })
                         }
-                        className="w-full rounded-lg bg-slate-800 p-2 text-cyan-400"
+                        className="w-full rounded-lg bg-slate-800 p-2 text-sky-400"
                       />
                     ) : (
-                      <span className="text-cyan-400">
+                      <span className="text-sky-400">
                         {member.power}
                       </span>
                     )}
@@ -337,7 +359,7 @@ const createMember = async (clanId) => {
                           role: member.role,
                         });
                       }}
-                      className="rounded-lg bg-cyan-500 px-4 py-2 font-bold text-black"
+                      className="rounded-lg bg-sky-500 px-4 py-2 font-bold text-black"
                     >
                       Edit
                     </button>

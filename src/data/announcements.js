@@ -9,10 +9,10 @@ const announcements = [
   },
   {
     id: 2,
-    title: "Clan Recruitment Open",
-    date: "Open",
+    title: "Clan Recruitment Information",
+    date: "Check Discord for current status",
     description:
-      "We're recruiting active Mech Arena players who enjoy teamwork and competitive gameplay.",
+      "Ask the SQS community on Discord about current clan recruitment availability.",
     type: "Recruitment",
   },
   {

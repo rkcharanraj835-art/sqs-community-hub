@@ -1,8 +1,128 @@
 {
   "rewrites": [
     {
+      "source": "/currencies",
+      "destination": "/currencies/index.html"
+    },
+    {
+      "source": "/skins",
+      "destination": "/skins/index.html"
+    },
+    {
+      "source": "/game-modes",
+      "destination": "/game-modes/index.html"
+    },
+    {
+      "source": "/maps",
+      "destination": "/maps/index.html"
+    },
+    {
+      "source": "/mods",
+      "destination": "/mods/index.html"
+    },
+    {
+      "source": "/implants",
+      "destination": "/implants/index.html"
+    },
+    {
+      "source": "/pilots",
+      "destination": "/pilots/index.html"
+    },
+    {
+      "source": "/weapons",
+      "destination": "/weapons/index.html"
+    },
+    {
+      "source": "/mechs",
+      "destination": "/mechs/index.html"
+    },
+    {
+      "source": "/calculators",
+      "destination": "/calculators/index.html"
+    },
+    {
+      "source": "/database",
+      "destination": "/database/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about/index.html"
+    },
+    {
+      "source": "/events",
+      "destination": "/events/index.html"
+    },
+    {
+      "source": "/rewards",
+      "destination": "/rewards/index.html"
+    },
+    {
+      "source": "/community",
+      "destination": "/community/index.html"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/gallery/index.html"
+    },
+    {
+      "source": "/videos",
+      "destination": "/videos/index.html"
+    },
+    {
+      "source": "/news",
+      "destination": "/news/index.html"
+    },
+    {
+      "source": "/clan",
+      "destination": "/clan/index.html"
+    },
+    {
+      "source": "/intel",
+      "destination": "/intel/index.html"
+    },
+    {
+      "source": "/planner",
+      "destination": "/planner/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "update-frosty-faire-2026",
+      "name": "Frosty Faire winter season",
+      "entityType": "gameUpdate",
+      "fields": {
+        "publicationDate": {
+          "value": "2026-12-04",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        },
+        "seasonDates": {
+          "value": "2026-12-04 through 2027-03-04",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        },
+        "newMech": {
+          "value": "Fortshell ? Legendary; Vault Shield protects against incoming attacks and grants buffs during and after activation.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        },
+        "newWeapon": {
+          "value": "Skycracker ? Legendary Missile Weapon; area damage on impact with continued blast damage for one second.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        },
+        "pilot": {
+          "value": "Legendary Pilot Nicklas can be earned through a 14-day login program; the last day to begin is 2027-02-19.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        },
+        "skins": {
+          "value": "Season-exclusive limited-edition skins and customization items are mentioned; names and artwork not listed in article.",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "official-frosty-faire"
+          ]
+        }
+      },
+      "sources": [
+        "official-frosty-faire"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "update-release-notes-3-500",
+      "name": "Release Notes 3.500",
+      "entityType": "gameUpdate",
+      "fields": {
+        "publicationDate": {
+          "value": "2026-11-30",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3500"
+          ]
+        },
+        "gameVersion": {
+          "value": "3.500",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3500"
+          ]
+        },
+        "balanceChanges": {
+          "value": {
+            "mechs": {
+              "Biform": "Paradigm Shift increases ally healing and damage",
+              "Onyx": "Quad Rocket applies short EMP and scales damage with lower target HP",
+              "Scorpius": "Javelin Array damage increased and more effective against Shields and Mods",
+              "Outlaw": "Foul Play range decreased"
+            },
+            "weapons": {
+              "ChainGun": "Damage increased; reload halved after kill or assist",
+              "BlastRPG": "Applies Weaken",
+              "Gemini": "Reload time slightly increased"
+            }
+          },
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3500"
+          ]
+        }
+      },
+      "sources": [
+        "official-release-3500"
+      ],
+      "gameVersion": "3.500",
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    },
+    {
+      "id": "update-release-notes-3-460",
+      "name": "Release Notes 3.460",
+      "entityType": "gameUpdate",
+      "fields": {
+        "publicationDate": {
+          "value": "2026-07-28",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ]
+        },
+        "gameVersion": {
+          "value": "3.460",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ]
+        },
+        "weapon": {
+          "value": "Bouncecritter is a Legendary Barrage Weapon with ricocheting projectiles.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ]
+        },
+        "feature": {
+          "value": "Plarium Play Streak Rewards are introduced in the update.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "official-release-3460"
+          ]
+        }
+      },
+      "sources": [
+        "official-release-3460"
+      ],
+      "gameVersion": "3.460",
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_OFFICIAL"
+    }
+  ]
+}

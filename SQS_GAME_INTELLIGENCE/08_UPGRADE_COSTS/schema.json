@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SQS transition-level upgrade cost record",
+  "type": "object",
+  "required": ["id", "entityType", "itemId", "from", "to", "costs", "status", "sourceIds", "checkedAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "entityType": { "enum": ["mech", "weapon", "pilot", "implant", "mod"] },
+    "itemId": { "type": "string" },
+    "energyCapacity": { "type": ["number", "null"] },
+    "from": { "type": ["object", "null"], "properties": { "rank": { "type": ["integer", "null"] }, "level": { "type": ["integer", "null"] } } },
+    "to": { "type": ["object", "null"], "properties": { "rank": { "type": ["integer", "null"] }, "level": { "type": ["integer", "null"] } } },
+    "costs": { "type": "object", "properties": { "credits": { "type": ["number", "null"] }, "blueprints": { "type": ["number", "null"] }, "aCoins": { "type": ["number", "null"] }, "pilotMarks": { "type": ["number", "null"] }, "implantParts": { "type": ["number", "null"] }, "basicModParts": { "type": ["number", "null"] }, "eliteModParts": { "type": ["number", "null"] } } },
+    "otherResources": { "type": ["array", "null"] },
+    "status": { "enum": ["VERIFIED_OFFICIAL", "VERIFIED_COMMUNITY", "PARTIALLY_VERIFIED", "COMMUNITY_REPORTED", "OUTDATED", "UNVERIFIED", "MISSING"] },
+    "sourceIds": { "type": "array", "items": { "type": "string" } },
+    "checkedAt": { "type": "string", "format": "date" },
+    "reason": { "type": "string" }
+  },
+  "additionalProperties": false
+}

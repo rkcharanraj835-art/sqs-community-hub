@@ -1,12 +1,18 @@
 export const navigation = [
   { name: "Home", path: "/" },
-  { name: "About", path: "/about" },
+  { name: "Game Intel", path: "/intel" },
+  { name: "Database", path: "/database" },
   { name: "Events", path: "/events" },
-  { name: "Rewards", path: "/rewards" },
   { name: "Community", path: "/community" },
   { name: "Our Squad", path: "/gallery" },
-  { name: "Videos", path: "/videos" },
-  { name: "Resources", path: "/news" },
   { name: "Clan", path: "/clan" },
-  { name: "Feed", path: "/feed" },
+];
+
+export const footerNavigation = [
+  ...navigation,
+  { name: "About SQS", path: "/about" },
+  { name: "Rewards", path: "/rewards" },
+  { name: "Videos", path: "/videos" },
+  { name: "Resources & Skins", path: "/news" },
+  { name: "Loadout Planner", path: "/planner" },
 ];

@@ -1,91 +1,52 @@
 import { motion } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
+
 import mechs from "../../../data/mechs";
 
 function FeaturedMechs() {
   return (
-    <section className="relative py-28 bg-[#070B14] overflow-hidden">
-      {/* Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(0,229,255,0.08),transparent_70%)]" />
+    <section className="bg-[#080b12] py-20 sm:py-24">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p className="sqs-eyebrow">Hangar / Mech archive</p>
+            <h2 className="sqs-display mt-3 text-5xl leading-none text-[#f2f5ff] sm:text-6xl">Field profiles</h2>
+            <p className="mt-4 max-w-xl text-sm leading-6 text-[#9ba9c0] sm:text-base">
+              A selection from the community mech collection. Explore the full catalog for more references.
+            </p>
+          </div>
+          <Link to="/news" className="group inline-flex items-center gap-2 border-b border-sky-300/50 pb-2 text-sm font-semibold text-sky-200 transition hover:border-sky-200">
+            Browse mech archive <ArrowUpRight aria-hidden="true" size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </Link>
+        </div>
 
-      <div className="relative max-w-7xl mx-auto px-6">
-
-        {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <p className="text-cyan-400 uppercase tracking-[8px] text-sm font-semibold">
-            Elite Arsenal
-          </p>
-
-          <h2 className="mt-4 text-5xl md:text-6xl font-black text-white">
-            Featured Mechs
-          </h2>
-
-          <p className="mt-6 text-slate-400 max-w-2xl mx-auto text-lg">
-            Discover the powerful machines used by the warriors of Square Squad.
-            Every mech has its own unique role and combat style.
-          </p>
-        </motion.div>
-
-        {/* Mech Grid */}
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-
+        <div className="grid gap-px border border-[#f2f5ff]/10 bg-[#f2f5ff]/10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {mechs.map((mech, index) => (
-
-            <motion.div
+            <motion.article
               key={mech.id}
-              initial={{ opacity: 0, y: 60 }}
+              initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{
-                delay: index * 0.08,
-                duration: 0.5,
-              }}
-              whileHover={{
-                y: -12,
-                scale: 1.03,
-              }}
-              className="group relative overflow-hidden rounded-3xl border border-cyan-500/20 bg-white/5 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400 hover:shadow-[0_0_35px_rgba(0,229,255,0.3)]"
+              transition={{ duration: 0.35, delay: index * 0.04 }}
+              className="group min-w-0 bg-[#111827] transition-colors hover:bg-[#172033]"
             >
-
-              {/* Image */}
-
-              <div className="relative h-64 flex items-center justify-center p-6">
-
-                <div className="absolute w-36 h-36 rounded-full bg-cyan-400/10 blur-3xl group-hover:bg-cyan-400/20 transition-all duration-300" />
-
+              <div className="flex h-56 items-center justify-center overflow-hidden p-5 sm:h-64">
                 <img
                   src={mech.image}
                   alt={mech.name}
-                  className="relative h-48 object-contain transition-transform duration-500 group-hover:scale-110"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.04]"
                 />
-
               </div>
-
-              {/* Info */}
-
-              <div className="border-t border-white/10 px-5 py-6">
-
-                <h3 className="text-xl font-bold text-white">
-                  {mech.name}
-                </h3>
-
-                <p className="mt-2 text-sm text-cyan-300">
-                  {mech.role}
-                </p>
-
+              <div className="border-t border-[#f2f5ff]/10 px-5 py-4">
+                <p className="sqs-eyebrow text-[0.6rem]">{mech.role}</p>
+                <h3 className="mt-2 font-semibold text-[#f2f5ff]">{mech.name}</h3>
               </div>
-
-            </motion.div>
-
+            </motion.article>
           ))}
-
         </div>
-
       </div>
     </section>
   );

@@ -3,13 +3,13 @@ import { onAuthStateChanged, signOut } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
 
 import { auth } from "../../firebase/firebase";
+import { isAllowedAdmin } from "../../services/adminAccess";
 
 import Sidebar from "../../components/admin/Sidebar";
 import Dashboard from "../../components/admin/Dashboard";
 import ClanManager from "../../components/admin/ClanManager";
 import EventManager from "../../components/admin/EventManager";
 import GalleryManager from "../../components/admin/GalleryManager";
-import Settings from "../../components/admin/Settings";
 import MemberManager from "../../components/admin/members/MemberManager";
 
 function Admin() {
@@ -19,42 +19,41 @@ function Admin() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-  const unsubscribe = onAuthStateChanged(auth, (user) => {
-    if (!user) {
-      navigate("/admin");
-      return;
-    }
+    let active = true;
+    const unsubscribe = onAuthStateChanged(auth, (user) => {
+      if (!active) return;
+      if (!isAllowedAdmin(user)) {
+        if (user) {
+          signOut(auth).catch((error) => {
+            console.error("Unable to sign out an unauthorized admin account.", error);
+          });
+        }
+        setLoading(false);
+        navigate("/admin", { replace: true });
+        return;
+      }
+      setLoading(false);
+    });
 
-    const allowedEmails = [
-      "rkcharanraj835@gmail.com",
-      "gnanavelv123@gmail.com",
-    ];
-
-    if (!allowedEmails.includes(user.email)) {
-      signOut(auth);
-      navigate("/admin");
-      return;
-    }
-
-    setLoading(false);
-  });
-
-  return () => unsubscribe();
-}, [navigate]);
+    return () => {
+      active = false;
+      unsubscribe();
+    };
+  }, [navigate]);
 
   if (loading) {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#070B14] text-white text-2xl">
-      Checking access...
+    <div className="flex min-h-screen items-center justify-center bg-[#080b12] text-lg text-white" role="status" aria-live="polite">
+      Checking admin access…
     </div>
   );
 }
 
   return (
-    <div className="flex min-h-screen bg-[#070B14]">
+    <div className="flex min-h-screen flex-col bg-[#080b12] lg:flex-row">
       <Sidebar page={page} setPage={setPage} />
 
-      <main className="flex-1 overflow-y-auto">
+      <main className="min-w-0 flex-1 overflow-y-auto">
         {page === "dashboard" && <Dashboard />}
 
         {page === "clans" && <ClanManager />}
@@ -62,8 +61,6 @@ function Admin() {
         {page === "events" && <EventManager />}
 
         {page === "gallery" && <GalleryManager />}
-
-        {page === "settings" && <Settings />}
 
         {page === "members" && <MemberManager />}
       </main>

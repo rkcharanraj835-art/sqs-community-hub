@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import {
   FaDiscord,
   FaWhatsapp,
@@ -7,7 +7,7 @@ import {
   FaArrowUp,
 } from "react-icons/fa";
 
-import { navigation } from "../../data/navigation";
+import { footerNavigation } from "../../data/navigation";
 
 function Footer() {
   const currentYear = new Date().getFullYear();
@@ -20,9 +20,8 @@ function Footer() {
   };
 
   return (
-    <footer className="relative mt-24 border-t border-white/10 bg-[#07090F]">
-      {/* Top Glow */}
-      <div className="absolute left-1/2 top-0 h-px w-3/4 -translate-x-1/2 bg-gradient-to-r from-transparent via-cyan-400 to-transparent opacity-70" />
+    <footer className="relative border-t border-white/10 bg-[#080b12]">
+      <div className="absolute left-0 top-0 h-px w-full bg-sky-300/40" />
 
       <div className="mx-auto max-w-7xl px-6 py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
@@ -30,7 +29,7 @@ function Footer() {
           {/* Brand */}
           <div>
             <div className="mb-5 flex items-center gap-3">
-              <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-cyan-500 text-lg font-bold text-black shadow-[0_0_25px_rgba(6,182,212,0.5)]">
+              <div className="flex h-12 w-12 items-center justify-center bg-sky-300 text-sm font-black text-[#080b12]">
                 SQS
               </div>
 
@@ -39,16 +38,14 @@ function Footer() {
                   SQUARE SQUAD
                 </h2>
 
-                <p className="text-sm text-cyan-400">
+                <p className="text-sm text-sky-400">
                   Mech Arena Community
                 </p>
               </div>
             </div>
 
             <p className="leading-7 text-slate-400">
-              India's futuristic Mech Arena community.
-              Join tournaments, earn rewards, meet skilled players,
-              and become part of the SQS family.
+              Square Squad's community hub for Mech Arena clans, event updates, creators, and player resources.
             </p>
           </div>
 
@@ -59,11 +56,11 @@ function Footer() {
             </h3>
 
             <div className="flex flex-col gap-3">
-              {navigation.map((item) => (
+              {footerNavigation.map((item) => (
                 <Link
                   key={item.name}
                   to={item.path}
-                  className="text-slate-400 transition hover:text-cyan-400"
+                  className="text-slate-400 transition hover:text-sky-400"
                 >
                   {item.name}
                 </Link>
@@ -81,7 +78,7 @@ function Footer() {
 
               <a
                 href="https://discord.gg/arqHG7P9dM"
-                className="flex items-center gap-3 text-slate-400 transition hover:text-cyan-400"
+                className="flex items-center gap-3 text-slate-400 transition hover:text-sky-400"
               >
                 <FaDiscord size={18} />
                 Discord
@@ -127,7 +124,7 @@ function Footer() {
 
             <button
               onClick={scrollToTop}
-              className="flex items-center gap-2 rounded-xl bg-cyan-500 px-5 py-3 font-semibold text-black transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_rgba(6,182,212,0.6)]"
+              className="flex items-center gap-2 bg-sky-300 px-5 py-3 font-semibold text-[#080b12] transition-colors hover:bg-sky-200"
             >
               <FaArrowUp />
               Back to Top
@@ -141,7 +138,7 @@ function Footer() {
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-sm text-slate-500 md:flex-row">
 
           <p>
-            © {currentYear} Square Squad (SQS). All Rights Reserved.
+            Â© {currentYear} Square Squad (SQS). All Rights Reserved.
           </p>
 
           <p>
@@ -149,6 +146,9 @@ function Footer() {
           </p>
 
         </div>
+        <p className="mx-auto mt-6 max-w-4xl text-center text-xs leading-5 text-slate-600">
+          Mech Arena and related trademarks belong to Plarium. SQS Community Hub is an independent fan community and is not affiliated with or endorsed by Plarium.
+        </p>
       </div>
     </footer>
   );

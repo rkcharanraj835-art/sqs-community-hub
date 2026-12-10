@@ -4,13 +4,21 @@ function MemberCard({
   onDelete,
 }) {
   return (
-    <div className="overflow-hidden rounded-2xl border border-cyan-500/20 bg-white/5 transition hover:border-cyan-400">
+    <div className="overflow-hidden rounded-2xl border border-sky-500/20 bg-white/5 transition hover:border-sky-400">
 
-      <img
-        src={member.image}
-        alt={member.ign}
-        className="h-56 w-full object-cover"
-      />
+      {member.image ? (
+        <img
+          src={member.image}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="h-56 w-full object-cover"
+        />
+      ) : (
+        <div className="flex h-56 items-center justify-center bg-white/5 text-sm text-slate-400">
+          No profile image
+        </div>
+      )}
 
       <div className="p-6">
 
@@ -18,11 +26,11 @@ function MemberCard({
           {member.ign}
         </h2>
 
-        <p className="mt-1 text-cyan-400">
+        <p className="mt-1 text-sky-400">
           {member.name}
         </p>
 
-        <span className="mt-4 inline-block rounded-full bg-cyan-500 px-3 py-1 text-sm font-bold text-black">
+        <span className="mt-4 inline-block rounded-full bg-sky-500 px-3 py-1 text-sm font-bold text-black">
           {member.role}
         </span>
 
@@ -41,13 +49,15 @@ function MemberCard({
         <div className="mt-6 flex gap-3">
 
           <button
+            type="button"
             onClick={onEdit}
-            className="flex-1 rounded-xl bg-cyan-500 py-3 font-bold text-black"
+            className="flex-1 rounded-xl bg-sky-500 py-3 font-bold text-black"
           >
             Edit
           </button>
 
           <button
+            type="button"
             onClick={onDelete}
             className="flex-1 rounded-xl bg-red-500 py-3 font-bold text-white"
           >

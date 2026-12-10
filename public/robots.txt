@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /profile
+Disallow: /feed
+Disallow: /dashboard
+
+Sitemap: https://sqs-community-hub.vercel.app/sitemap.xml

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "skin-tengu-deathless",
+      "name": "Deathless",
+      "entityType": "skin",
+      "fields": {
+        "mech": {
+          "value": "Tengu",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-skins"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Legendary",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "support-skins"
+          ],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Official article includes imagery but no repository artwork asset is mapped."
+        },
+        "acquisition": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "Specific acquisition method for this skin is not stated."
+        },
+        "availability": {
+          "value": "Skin example shown in April 2026 support article; current availability not documented",
+          "status": "PARTIALLY_VERIFIED",
+          "sourceIds": [
+            "support-skins"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "support-skins"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

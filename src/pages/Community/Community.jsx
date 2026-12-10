@@ -64,13 +64,13 @@ const rules = [
 
 function Community() {
   return (
-    <main className="min-h-screen bg-[#05070D] py-28">
+    <main className="min-h-screen bg-[#080b12] py-28">
       <div className="mx-auto max-w-7xl px-6">
 
         <SectionHeader
           subtitle="Join Our Community"
           title="Become a Part of SQS"
-          description="Connect with players, participate in tournaments, earn rewards, and grow together with one of the most active Mech Arena communities."
+          description="Connect with Square Squad players, follow event announcements, and find the official community channels."
         />
 
         {/* Social Cards */}
@@ -88,10 +88,10 @@ function Community() {
               whileHover={{
                 y: -8,
               }}
-              className="rounded-3xl border border-cyan-500/20 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400 hover:shadow-[0_0_40px_rgba(0,229,255,0.25)]"
+              className="rounded-xl border border-white/10 bg-[#111827] p-8  transition-all duration-300 hover:border-sky-400 hover:shadow-[0_0_40px_rgba(96,165,250,0.25)]"
             >
               <div
-                className={`flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-r ${card.color} text-4xl text-white`}
+                className={`flex h-20 w-20 items-center justify-center rounded-xl bg-gradient-to-r ${card.color} text-4xl text-white`}
               >
                 {card.icon}
               </div>
@@ -104,12 +104,14 @@ function Community() {
                 {card.description}
               </p>
 
-              <button
-                onClick={() => window.open(card.link, "_blank")}
-                className="mt-8 rounded-2xl bg-cyan-500 px-6 py-3 font-semibold text-black transition hover:scale-105 hover:bg-cyan-400"
+              <a
+                href={card.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex rounded-lg bg-sky-300 px-6 py-3 font-semibold text-slate-950 transition hover:bg-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-100"
               >
                 {card.button}
-              </button>
+              </a>
             </motion.div>
 
           ))}
@@ -136,9 +138,9 @@ function Community() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="rounded-3xl border border-white/10 bg-white/5 p-8 text-center backdrop-blur-xl"
+                className="rounded-xl border border-white/10 bg-[#111827] p-8 text-center "
               >
-                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-cyan-500/10 text-4xl text-cyan-400">
+                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-sky-500/10 text-4xl text-sky-400">
                   {rule.icon}
                 </div>
 

@@ -1,0 +1,3149 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-10",
+  "officialRosterClaim": {
+    "value": "40+ maps",
+    "status": "VERIFIED_OFFICIAL",
+    "sourceIds": [
+      "plarium-game"
+    ],
+    "note": "Official overview count claim, not an audited map census."
+  },
+  "records": [
+    {
+      "id": "map-acropolis",
+      "name": "Acropolis",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-agora",
+      "name": "Agora",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-artifact-x",
+      "name": "Artifact X",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-backalley",
+      "name": "Backalley",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-beatdown-club",
+      "name": "Beatdown Club",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-central-station",
+      "name": "Central Station",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-colonnade",
+      "name": "Colonnade",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-constant",
+      "name": "Constant",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-container-city",
+      "name": "Container City",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-crane-yard",
+      "name": "Crane Yard",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-crimson-works",
+      "name": "Crimson Works",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-dockyard",
+      "name": "Dockyard",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-equilibrium",
+      "name": "EQuilibrium",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-fortune-towers",
+      "name": "Fortune Towers",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-freight-depot",
+      "name": "Freight Depot",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-frost-rink",
+      "name": "Frost Rink",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-ground-zero",
+      "name": "Ground Zero",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-hanging-gardens",
+      "name": "Hanging Gardens",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-high-bridge",
+      "name": "High Bridge",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-hope-launchpad",
+      "name": "Hope Launchpad",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-imperial-temple",
+      "name": "Imperial Temple",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch",
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5",
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5",
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-nebula-square",
+      "name": "Nebula Square",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-neon-central",
+      "name": "Neon Central",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-paradise-plaza",
+      "name": "Paradise Plaza",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch",
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5",
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5",
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-powder-parkway",
+      "name": "Powder Parkway",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-shevchenko-park",
+      "name": "Shevchenko Park",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-singularity",
+      "name": "Singularity",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": "Official overview describes Singularity's shifting corridors.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "plarium-game"
+          ],
+          "notes": null
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5",
+        "plarium-game"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "map-skyship-11",
+      "name": "Skyship 11",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": "Official overview describes the soaring Skyship 11 map.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "plarium-game"
+          ],
+          "notes": null
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch",
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5",
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5",
+        "infohub-maps-cpc",
+        "plarium-game"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    },
+    {
+      "id": "map-snowdrift-stage",
+      "name": "Snowdrift Stage",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-the-stacks",
+      "name": "The Stacks",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-tunnel-of-fate",
+      "name": "Tunnel of Fate",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-two-arches",
+      "name": "Two Arches",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-vmd-lab",
+      "name": "VMD Lab",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-zc-cargo-dock",
+      "name": "ZC Cargo Dock",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-zc-control",
+      "name": "ZC Control",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-zc-shop-floor",
+      "name": "ZC Shop Floor",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "5v5 Deathmatch"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-5v5"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-5v5"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-biogear-lab",
+      "name": "Biogear Lab",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-campaings-forge",
+      "name": "Campaings Forge",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-elon-station",
+      "name": "Elon Station",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-gray",
+      "name": "Gray",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-forbidden-city",
+      "name": "Forbidden City",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-mech-arena",
+      "name": "Mech Arena",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-mesa-verde-annex",
+      "name": "Mesa Verde Annex",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-patterson-station",
+      "name": "Patterson Station",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-scarlet-atrium",
+      "name": "Scarlet Atrium",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-site-313",
+      "name": "Site 313",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-smokestacks",
+      "name": "Smokestacks",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No inspected source described map environment."
+        },
+        "availableModes": {
+          "value": [
+            "Control Point"
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [
+            "infohub-maps-cpc"
+          ],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "infohub-maps-cpc"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "VERIFIED_COMMUNITY"
+    },
+    {
+      "id": "map-arboretum",
+      "name": "Arboretum",
+      "entityType": "map",
+      "fields": {
+        "environment": {
+          "value": "Official overview describes Arboretum's Art Deco setting.",
+          "status": "VERIFIED_OFFICIAL",
+          "sourceIds": [
+            "plarium-game"
+          ],
+          "notes": null
+        },
+        "availableModes": {
+          "value": [
+            null
+          ],
+          "status": "VERIFIED_COMMUNITY",
+          "sourceIds": [],
+          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+        },
+        "mapSize": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectives": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "objectivePositions": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "spawnInfo": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "tacticalNotes": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": null
+        },
+        "artwork": {
+          "value": null,
+          "status": "MISSING",
+          "sourceIds": [],
+          "notes": "No repository artwork asset found; UI placeholder is intentional."
+        }
+      },
+      "sources": [
+        "plarium-game"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "PARTIALLY_VERIFIED"
+    }
+  ]
+}

@@ -30,13 +30,13 @@ const cards = [
     icon: <FaUsers />,
     title: "Our Community",
     description:
-      "Our members participate in weekly events, custom matches, giveaways, and community discussions while helping each other grow as better Mech Arena players.",
+      "Members can connect through community channels, join events when they are announced, and help each other improve as Mech Arena players.",
   },
 ];
 
 function About() {
   return (
-    <main className="min-h-screen bg-[#05070D] py-28">
+    <main className="min-h-screen bg-[#080b12] py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
           subtitle="About SQS"
@@ -57,9 +57,9 @@ function About() {
               whileHover={{
                 y: -8,
               }}
-              className="rounded-3xl border border-cyan-500/20 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400 hover:shadow-[0_0_35px_rgba(0,229,255,0.25)]"
+              className="rounded-xl border border-white/10 bg-[#111827] p-8  transition-all duration-300 hover:border-sky-400 hover:shadow-[0_0_35px_rgba(96,165,250,0.25)]"
             >
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-500/10 text-3xl text-cyan-400">
+              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-lg bg-sky-500/10 text-3xl text-sky-400">
                 {card.icon}
               </div>
 
@@ -80,7 +80,7 @@ function About() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          className="mt-24 rounded-3xl border border-cyan-500/20 bg-gradient-to-r from-cyan-500/10 to-orange-500/10 p-12 text-center"
+          className="mt-24 rounded-xl border border-white/10 bg-gradient-to-r from-sky-500/10 to-orange-500/10 p-12 text-center"
         >
           <h2 className="font-orbitron text-4xl font-black text-white">
             Together We Fight.

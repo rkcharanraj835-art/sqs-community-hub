@@ -1,134 +1,115 @@
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  FaCalendarAlt,
-  FaClock,
-  FaGift,
-  FaUsers,
-  FaHourglassEnd,
-} from "react-icons/fa";
+import { useEffect, useState } from "react";
+import { ArrowRight, CalendarDays } from "lucide-react";
+import { collection, getDocs } from "firebase/firestore";
+import { Link } from "react-router-dom";
 
-import events from "../../../data/events";
-import { socials } from "../../../data/socials";
-import EventRulesModal from "../../Events/EventRulesModal";
+import { db } from "../../../firebase/firebase";
+
+function getRegistrationUrl(event) {
+  try {
+    const url = new URL(event.registrationUrl || event.registerUrl);
+    return url.protocol === "https:" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
 
 function UpcomingEvents() {
-  // Show only featured events
-  
-  const featuredEvents = events.filter((event) => event.featured);
-  const [showRules, setShowRules] = useState(false);
-  const [accepted, setAccepted] = useState(false);
+  const [events, setEvents] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
+  const [retry, setRetry] = useState(0);
+
+  useEffect(() => {
+    let active = true;
+
+    async function loadEvents() {
+      setLoading(true);
+      setError(false);
+      try {
+        const snapshot = await getDocs(collection(db, "events"));
+        if (active) {
+          setEvents(snapshot.docs.slice(0, 3).map((eventDoc) => ({
+            id: eventDoc.id,
+            ...eventDoc.data(),
+          })));
+        }
+      } catch (loadError) {
+        console.error("Unable to load the homepage event board.", loadError);
+        if (active) setError(true);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
+
+    loadEvents();
+    return () => { active = false; };
+  }, [retry]);
 
   return (
-    <section className="relative overflow-hidden bg-[#070B14] py-28">
-      {/* Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(255,119,0,0.08),transparent_70%)]" />
-
-      <div className="relative mx-auto max-w-7xl px-6">
-        {/* Heading */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mb-16 text-center"
-        >
-          <p className="text-sm font-semibold uppercase tracking-[8px] text-orange-400">
-            Battle Schedule
-          </p>
-
-          <h2 className="mt-4 text-5xl font-black text-white md:text-6xl">
-            Upcoming Events
-          </h2>
-
-          <p className="mx-auto mt-6 max-w-3xl text-lg text-slate-400">
-            Participate in tournaments, community nights, and exciting squad
-            battles hosted by SQS.
-          </p>
-        </motion.div>
-
-        <div className="space-y-8">
-          {featuredEvents.map((event, index) => (
-            <motion.div
-              key={event.id}
-              initial={{ opacity: 0, y: 60 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.15 }}
-              className="rounded-3xl border border-orange-500/20 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:border-orange-400 hover:shadow-[0_0_35px_rgba(255,119,0,0.25)]"
-            >
-              <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
-                {/* Left */}
-                <div className="max-w-3xl">
-                  <span className="rounded-full bg-orange-500/10 px-4 py-1 text-xs font-bold uppercase tracking-widest text-orange-300">
-                    {event.status}
-                  </span>
-
-                  <h3 className="mt-5 text-3xl font-bold text-white">
-                    {event.title}
-                  </h3>
-
-                  <p className="mt-5 leading-7 text-slate-400">
-                    {event.description}
-                  </p>
-
-                  {/* Registration Closing */}
-                  <div className="mt-6 flex items-center gap-3 rounded-xl border border-orange-500/20 bg-orange-500/5 px-4 py-3 text-orange-300">
-                    <FaHourglassEnd className="text-orange-400" />
-                    <span className="font-medium">
-                      Registration closes:
-                    </span>
-                    <span>{event.registrationClose}</span>
-                  </div>
-
-                  {/* Event Details */}
-                  <div className="mt-8 grid gap-5 sm:grid-cols-2">
-                    <div className="flex items-center gap-3 text-slate-300">
-                      <FaCalendarAlt className="text-orange-400" />
-                      {event.date}
-                    </div>
-
-                    <div className="flex items-center gap-3 text-slate-300">
-                      <FaClock className="text-orange-400" />
-                      {event.time}
-                    </div>
-
-                    <div className="flex items-center gap-3 text-slate-300">
-                      <FaGift className="text-orange-400" />
-                      {event.prize}
-                    </div>
-
-                    <div className="flex items-center gap-3 text-slate-300">
-                      <FaUsers className="text-orange-400" />
-                      {event.mode}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Register Button */}
-                <div className="flex justify-center lg:justify-end">
-                <button
-                  onClick={() => {
-                    setShowRules(true);
-                    setAccepted(false);
-                  }}
-                  className="rounded-2xl bg-gradient-to-r from-orange-500 to-orange-600 px-8 py-4 font-bold text-white transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,119,0,0.45)]"
-                >
-                  Register Now
-                </button>
-              </div>
-
-              </div>
-            </motion.div>
-          ))}
+    <section id="sqs-operations" className="bg-[#111827] py-20 sm:py-24">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p className="sqs-eyebrow">SQS Dispatch / 01</p>
+            <h2 className="sqs-display mt-3 text-5xl leading-none text-[#f2f5ff] sm:text-6xl">On the board</h2>
+            <p className="mt-4 max-w-xl text-sm leading-6 text-[#9ba9c0] sm:text-base">
+              Events published by Square Squad. Check the full event desk for rules and registration details.
+            </p>
+          </div>
+          <Link to="/events" className="group inline-flex min-h-11 items-center gap-2 border-b border-sky-300/50 pb-2 text-sm font-semibold text-sky-200 transition hover:border-sky-200 hover:text-sky-100">
+            Open event desk <ArrowRight aria-hidden="true" size={16} className="transition-transform group-hover:translate-x-1" />
+          </Link>
         </div>
+
+        {loading && (
+          <div role="status" className="grid gap-px border border-[#f2f5ff]/10 bg-[#f2f5ff]/10 sm:grid-cols-3">
+            {[0, 1, 2].map((item) => <div key={item} className="min-h-44 animate-pulse bg-[#111827] p-6"><span className="sr-only">Loading published events</span><div className="h-3 w-20 bg-white/10" /><div className="mt-7 h-6 w-3/4 bg-white/10" /><div className="mt-4 h-3 w-1/2 bg-white/10" /></div>)}
+          </div>
+        )}
+
+        {!loading && error && (
+          <div className="border border-[#f2f5ff]/10 bg-[#080b12] p-8 sm:p-10">
+            <p role="alert" className="text-[#f2f5ff]">The event board could not be loaded.</p>
+            <button type="button" onClick={() => setRetry((value) => value + 1)} className="mt-4 text-sm font-semibold text-sky-200 underline decoration-sky-300/50 underline-offset-4 hover:text-sky-100">Retry</button>
+          </div>
+        )}
+
+        {!loading && !error && events.length === 0 && (
+          <div className="flex flex-col gap-5 border border-[#f2f5ff]/10 bg-[#080b12] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9">
+            <div className="flex items-start gap-4">
+              <CalendarDays aria-hidden="true" className="mt-1 shrink-0 text-sky-300" />
+              <div>
+                <h3 className="font-semibold text-[#f2f5ff]">Nothing published right now</h3>
+                <p className="mt-2 max-w-xl text-sm leading-6 text-[#9ba9c0]">When SQS publishes an event, it will appear here. Check the event desk or community channels for updates.</p>
+              </div>
+            </div>
+            <Link to="/events" className="shrink-0 text-sm font-semibold text-sky-200 hover:text-sky-100">Visit event desk <span aria-hidden="true">↗</span></Link>
+          </div>
+        )}
+
+        {!loading && !error && events.length > 0 && (
+          <div className="grid gap-px border border-[#f2f5ff]/10 bg-[#f2f5ff]/10 sm:grid-cols-2 lg:grid-cols-3">
+            {events.map((event, index) => {
+              const registrationUrl = getRegistrationUrl(event);
+              return (
+                <article key={event.id} className="group flex min-h-52 flex-col bg-[#111827] p-6 transition-colors hover:bg-[#172033] sm:p-7">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="sqs-eyebrow text-[0.62rem]">Dispatch / 0{index + 1}</span>
+                    {event.status && <span className="border border-sky-300/25 px-2 py-1 text-[0.62rem] font-semibold uppercase tracking-wider text-sky-200">{event.status}</span>}
+                  </div>
+                  <h3 className="sqs-display mt-7 text-3xl leading-none text-[#f2f5ff]">{event.title || "SQS Community Event"}</h3>
+                  {event.description && <p className="mt-3 line-clamp-2 text-sm leading-6 text-[#9ba9c0]">{event.description}</p>}
+                  <div className="mt-auto flex items-end justify-between gap-3 pt-6">
+                    <p className="text-xs text-[#9ba9c0]">{event.date || "Details on event desk"}</p>
+                    {registrationUrl && /open/i.test(event.status || "") && <a href={registrationUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-bold uppercase tracking-wider text-sky-200 hover:text-sky-100">Register ↗</a>}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        )}
       </div>
-
-        <EventRulesModal
-          open={showRules}
-          onClose={() => setShowRules(false)}
-          registerUrl={socials.eventForms}
-        />
-
     </section>
   );
 }

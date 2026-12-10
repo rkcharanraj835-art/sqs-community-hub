@@ -35,14 +35,14 @@ function GlassCard({
         "shadow-lg",
         "transition-all duration-300",
         hover &&
-          "hover:border-cyan-400/40 hover:shadow-[0_0_35px_rgba(6,182,212,0.25)]",
+          "hover:border-sky-400/40 hover:shadow-[0_0_35px_rgba(96,165,250,0.25)]",
         paddingSize[padding],
         className
       )}
     >
       {/* Glow Effect */}
       <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 hover:opacity-100">
-        <div className="absolute -top-20 left-1/2 h-40 w-40 -translate-x-1/2 rounded-full bg-cyan-400/20 blur-3xl" />
+        <div className="absolute -top-20 left-1/2 h-40 w-40 -translate-x-1/2 rounded-full bg-sky-400/20 blur-3xl" />
       </div>
 
       {/* Card Content */}

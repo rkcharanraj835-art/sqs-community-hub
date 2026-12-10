@@ -1,31 +1,34 @@
 import { signInWithPopup } from "firebase/auth";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import { auth, provider } from "../../firebase/firebase";
+import { isAllowedAdmin } from "../../services/adminAccess";
 
 function AdminLogin() {
   const navigate = useNavigate();
+  const [message, setMessage] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const login = async () => {
+    setMessage("");
+    setLoading(true);
+
     try {
       const result = await signInWithPopup(auth, provider);
 
-      const user = result.user;
-
-      const allowedEmails = [
-        "rkcharanraj835@gmail.com",
-        "gnanavelv123@gmail.com",
-      ];
-
-      if (!allowedEmails.includes(user.email)) {
-        toast.success("Access Denied!");
+      if (!isAllowedAdmin(result.user)) {
+        setMessage("This Google account does not have admin access.");
         await auth.signOut();
         return;
       }
 
       navigate("/admin/dashboard");
     } catch (err) {
-      console.error(err);
+      console.error("Admin sign-in failed.", err);
+      setMessage("Sign-in could not be completed. Please try again.");
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -34,7 +37,7 @@ function AdminLogin() {
     <div className="w-full max-w-md rounded-3xl border border-white/10 bg-white/5 p-10 text-center shadow-2xl backdrop-blur-2xl">
 
       <div className="mb-8">
-        <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-500/10 ring-1 ring-cyan-400/30">
+        <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-500/10 ring-1 ring-sky-400/30">
           <span className="text-3xl">⚡</span>
         </div>
 
@@ -48,8 +51,10 @@ function AdminLogin() {
       </div>
 
       <button
+        type="button"
         onClick={login}
-        className="group flex w-full items-center justify-center gap-3 rounded-xl bg-white px-6 py-4 font-semibold text-gray-900 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-gray-100"
+        disabled={loading}
+        className="group flex w-full items-center justify-center gap-3 rounded-xl bg-white px-6 py-4 font-semibold text-gray-900 shadow-lg transition-all duration-300 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300 disabled:cursor-wait disabled:opacity-60"
       >
         <svg
           className="h-5 w-5"
@@ -73,8 +78,14 @@ function AdminLogin() {
           />
         </svg>
 
-        Sign in with Google
+        {loading ? "Connecting…" : "Sign in with Google"}
       </button>
+
+      {message && (
+        <p role="alert" className="mt-4 text-sm text-red-300">
+          {message}
+        </p>
+      )}
 
       <p className="mt-8 text-xs text-gray-500">
         Protected access • SQS Community Hub

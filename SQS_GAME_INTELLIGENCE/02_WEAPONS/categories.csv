@@ -1,0 +1,10 @@
+id,name,entityType,status,gameVersion,checkedAt,classification,sources,fieldEvidence
+weapon-type-1,Assault,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Assault,"[""wiki-gg""]","{""classification"":{""value"":""Assault"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-2,Missile,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Missile,"[""wiki-gg""]","{""classification"":{""value"":""Missile"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-3,Beam,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Beam,"[""wiki-gg""]","{""classification"":{""value"":""Beam"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-4,Close Quarters,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Close Quarters,"[""wiki-gg""]","{""classification"":{""value"":""Close Quarters"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-5,Sniper,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Sniper,"[""wiki-gg""]","{""classification"":{""value"":""Sniper"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-6,Guided,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Guided,"[""wiki-gg""]","{""classification"":{""value"":""Guided"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-7,Artillery,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Artillery,"[""wiki-gg""]","{""classification"":{""value"":""Artillery"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-8,Heavy Duty,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Heavy Duty,"[""wiki-gg""]","{""classification"":{""value"":""Heavy Duty"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"
+weapon-type-9,Barrage,weaponCategory,VERIFIED_COMMUNITY,,2026-12-10,Barrage,"[""wiki-gg""]","{""classification"":{""value"":""Barrage"",""status"":""VERIFIED_COMMUNITY"",""sourceIds"":[""wiki-gg""]}}"

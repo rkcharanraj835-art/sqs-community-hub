@@ -22,7 +22,7 @@ function SectionTitle({
     >
       {/* Small Label */}
       {subtitle && (
-        <span className="mb-3 inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1 text-sm font-semibold uppercase tracking-[0.2em] text-cyan-400">
+        <span className="mb-3 inline-flex rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-1 text-sm font-semibold uppercase tracking-[0.2em] text-sky-400">
           {subtitle}
         </span>
       )}
@@ -33,7 +33,7 @@ function SectionTitle({
       </h2>
 
       {/* Accent Line */}
-      <div className="mt-5 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-400 to-orange-400" />
+      <div className="mt-5 h-1 w-24 rounded-full bg-gradient-to-r from-sky-400 to-orange-400" />
 
       {/* Description */}
       {description && (
