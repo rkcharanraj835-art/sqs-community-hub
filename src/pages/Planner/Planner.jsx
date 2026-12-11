@@ -3,7 +3,7 @@ import { ArrowDownToLine, Clipboard, Save, Trash2 } from "lucide-react";
 import { useSearchParams } from "react-router-dom";
 
 import { officialRules } from "../../data/gameCatalog";
-import { useGameCatalog } from "../../data/GameCatalogContext";
+import { useGameCatalog } from "../../data/useGameCatalog";
 import localMechAssets from "../../data/mechs";
 import { validateLoadout } from "../../lib/loadoutValidation";
 

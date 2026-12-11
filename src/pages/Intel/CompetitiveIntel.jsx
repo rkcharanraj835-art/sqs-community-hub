@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import { useGameCatalog } from "../../data/GameCatalogContext";
+import { useGameCatalog } from "../../data/useGameCatalog";
 
 const sections = {
   meta: { title: "Meta watch", intro: "A trustworthy tier list needs a dated build, player sample, mode, Mech and Weapon ranks, and balance version. SQS has not collected a current, reproducible match sample, so this page does not rank equipment yet.", cards: [["Evidence needed", "Current usage and win data", "No public telemetry dataset is connected."], ["Version control", "Balance changes move the baseline", "Review official updates before comparing older advice."], ["Community review", "Recommendations need a source and date", "Player submissions remain labeled as community opinion."]] },

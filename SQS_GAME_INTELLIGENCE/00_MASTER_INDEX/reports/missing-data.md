@@ -1,13 +1,13 @@
 # Data quality and missing-data report
 
-Generated 2026-12-10T17:09:15.761Z. These counts describe captured repository records only. They are not claims of exhaustive game coverage.
+Generated 2026-12-11T14:04:08.448Z. These counts describe captured repository records only. They are not claims of exhaustive game coverage.
 
 ## Coverage
 
 - Captured records: 240
 - Entire-record verified: 76 (31.7%)
 - Field evidence entries: 1022
-- Verified field entries: 218 (21.3%)
+- Verified field entries: 217 (21.2%)
 - Sources in registry: 40
 - Exact upgrade transitions: 0
 
@@ -31,7 +31,7 @@ Generated 2026-12-10T17:09:15.761Z. These counts describe captured repository re
 
 - **gameMode:** 6 records have one or more missing required fields. description (6), rules (6), playerCount (6), maps (6)
 - **implant:** 5 records have one or more missing required fields. levelProgression (5)
-- **map:** 48 records have one or more missing required fields. environment (45), objectives (48), tacticalNotes (48)
+- **map:** 48 records have one or more missing required fields. environment (45), objectives (48), tacticalNotes (48), availableModes (1)
 - **mech:** 47 records have one or more missing required fields. energyCapacity (47), health (47), speed (47), weaponSlots (47), ability (47)
 - **mod:** 7 records have one or more missing required fields. levelEffects (7), healthOrProtectionStatistics (7)
 - **pilot:** 36 records have one or more missing required fields. ability (36), implantSlots (36), rankProgression (36), levelProgression (36)
@@ -72,6 +72,6 @@ Generated 2026-12-10T17:09:15.761Z. These counts describe captured repository re
 ## Validation results
 
 - Invalid numeric values: 0
-- Validation errors: 1
+- Validation errors: 0
 - Warnings: 0
 - Community and editorial records remain labeled separately from official facts. Null means unknown or uncaptured, never zero.

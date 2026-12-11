@@ -4,9 +4,9 @@ const clans = [
     image: "/clans/sqs1.png",
     members: [
       {
-        name: "Charan",
+        name: "GHOST",
         id: "2967996",
-        power: 46575,
+        power: 60512,
         role: "Leader",
       },
 

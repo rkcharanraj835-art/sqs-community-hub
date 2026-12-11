@@ -3,7 +3,7 @@ import AppRoutes from "./routes/AppRoutes";
 import ScrollToTop from "./components/common/ScrollToTop";
 import SeoManager from "./components/common/SeoManager";
 import { Toaster } from "react-hot-toast";
-import { GameCatalogProvider } from "./data/GameCatalogContext";
+import { GameCatalogProvider } from "./data/GameCatalogProvider";
 
 function App() {
   return (

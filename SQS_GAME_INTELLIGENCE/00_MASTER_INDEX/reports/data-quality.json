@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:09:15.761Z",
+  "generatedAt": "2026-12-11T14:04:08.448Z",
   "totalRecords": 240,
   "recordsByEntity": {
     "mech": 47,
@@ -75,12 +75,12 @@
   "fieldsByStatus": {
     "COMMUNITY_REPORTED": 388,
     "VERIFIED_OFFICIAL": 137,
-    "VERIFIED_COMMUNITY": 81,
-    "MISSING": 368,
+    "VERIFIED_COMMUNITY": 80,
+    "MISSING": 369,
     "PARTIALLY_VERIFIED": 20,
     "UNVERIFIED": 28
   },
-  "fieldVerificationPercent": 21.3,
+  "fieldVerificationPercent": 21.2,
   "sourceCount": 40,
   "exactUpgradeTransitions": 0,
   "missingUpgradeProgressions": 149,
@@ -133,7 +133,8 @@
       "missingFields": {
         "environment": 45,
         "objectives": 48,
-        "tacticalNotes": 48
+        "tacticalNotes": 48,
+        "availableModes": 1
       }
     },
     "gameMode": {
@@ -153,8 +154,6 @@
     }
   },
   "invalidNumericValues": [],
-  "errors": [
-    "map-arboretum.availableModes: verified field has no direct source"
-  ],
+  "errors": [],
   "warnings": []
 }

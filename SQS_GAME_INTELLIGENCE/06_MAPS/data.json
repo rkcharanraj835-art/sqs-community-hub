@@ -3094,12 +3094,10 @@
           "notes": null
         },
         "availableModes": {
-          "value": [
-            null
-          ],
-          "status": "VERIFIED_COMMUNITY",
+          "value": null,
+          "status": "MISSING",
           "sourceIds": [],
-          "notes": "Based on the named selector page; map rotation and current availability are not verified."
+          "notes": "No identifiable mode or direct source recorded; confirm in game."
         },
         "mapSize": {
           "value": null,
