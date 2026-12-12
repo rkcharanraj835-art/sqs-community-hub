@@ -1,51 +1,835 @@
-
 {
   "Surge": {
-    "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Surge",
-    "status": "COMMUNITY_REPORTED",
     "fields": {
       "energyCapacity": {
-        "min": null,
-        "max": null
+        "min": 6,
+        "max": 24
       },
-      "speedKph": null,
+      "speedKph": 29,
       "health": {
-        "rank1Level1": null,
-        "rank6Level7": null
+        "rank1Level1": 9000,
+        "rank6Level7": 170400
       },
       "ability": "Storm Dash",
       "abilitySummary": "Dash and EMP effect; exact current duration, cooldown and damage not confirmed in the official source inspected.",
-      "cooldownSeconds": null,
-      "durationSeconds": null
+      "cooldownSeconds": 7,
+      "durationSeconds": 3
     }
   },
   "Eclipse": {
-    "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Eclipse",
-    "status": "COMMUNITY_REPORTED",
     "fields": {
       "energyCapacity": {
-        "min": null,
-        "max": null
+        "min": 6,
+        "max": 24
       },
-      "speedKph": null,
+      "speedKph": 28,
       "health": {
-        "rank1Level1": null,
-        "rank6Level7": null
+        "rank1Level1": 9000,
+        "rank6Level7": 170400
       },
       "ability": "Phase Cloak",
       "abilitySummary": "Ability summary from prior catalog; independently recheck current version before publishing numeric/mechanical details.",
-      "cooldownSeconds": null,
-      "durationSeconds": null
+      "cooldownSeconds": 10,
+      "durationSeconds": 8
     }
   },
   "Fortshell": {
-    "sourceUrl": "https://company.plarium.com/en/articles/mech-arena-launches-winter-season-frosty-faire/",
-    "status": "PARTIALLY_VERIFIED",
     "fields": {
-      "energyCapacity": null,
-      "health": null,
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 13800,
+        "rank6Level7": 261300
+      },
       "ability": "Vault Shield",
-      "abilitySummary": "Official release article named the Mech; detailed ability values not extracted in this research pass."
+      "abilitySummary": "Base: Becomes Invincible. Can't take DMG fromWeapons or Abilities. Fortshell's Weapon DMG is reduced by 80%. Rank 5: On Ability activation, gains a Speed boost and status effects are removed.Rank 6: On Ability end, gets a temporary Weapon DMGboost. Max Rank: Fortshell's Weapon DMG is reduced by 40%.",
+      "cooldownSeconds": 15,
+      "durationSeconds": 7
+    }
+  },
+  "Deathwalker": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 19,
+      "health": {
+        "rank1Level1": 12000,
+        "rank6Level7": 227300
+      },
+      "ability": "Reanimate",
+      "abilitySummary": "Once activated, a point appears on the ground and Deathwalker's Speed increases. If Deathwalker is killed while the Ability is active, it's returned to that point with 100% of the HP it had at the time of activation, plus a % of its total HP. It's also invulnerable while being returned.",
+      "cooldownSeconds": 15,
+      "durationSeconds": 15
+    }
+  },
+   "Redox": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 12800,
+        "rank6Level7": 227300
+      },
+      "ability": "Caustic Blast",
+      "abilitySummary": "Emits a chemical burst that applies Stasis and a Corrosion Effect to nearby enemies, slowing and damaging them.",
+      "cooldownSeconds": 8,
+      "durationSeconds": 6
+    }
+  },
+  "Outlaw": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 24,
+      "health": {
+        "rank1Level1": 11300,
+        "rank6Level7": 213100
+      },
+      "ability": "Foul play",
+      "abilitySummary": "Targets an enemy Mech, even through walls, to disable its Weapons and put its Ability on Cooldown. The time this takes to come into effect depends on how far the target is. Any other enemies within a certain radius of the target are also affected.",
+      "cooldownSeconds": 15,
+      "durationSeconds": null
+    }
+  },
+   "Volti": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 21,
+      "health": {
+        "rank1Level1": 11000,
+        "rank6Level7": 207400
+      },
+      "ability": "Thunderstorm",
+      "abilitySummary": "Locks on and teleports a drone to the target. The drone projects a damaging zone and applies Shock. The more enemies in the damage zone, the shorter the Ability Duration. Damage doesn't bypass Shields.",
+      "cooldownSeconds": 13,
+      "durationSeconds": 6
+    }
+  },
+  "Scorpius": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 21,
+      "health": {
+        "rank1Level1": 9300,
+        "rank6Level7":176100
+      },
+      "ability": "Javelin Array",
+      "abilitySummary": "A built-in Ability Weapon with its own Cooldown timer. Launches a powerful Javelin salvo at its locked target, who is not notified of the lock. Ability has 2 charges. Deals additional Damage to Personal Mech Shields and Mod Shields.",
+      "cooldownSeconds": 10,
+      "durationSeconds": null
+    }
+  },
+  "Onyx": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 10300,
+        "rank6Level7":198900
+      },
+      "ability": "Quad Rocket",
+      "abilitySummary": "A built-in Ability Weapon with a cooldown timer. When activated, this Ability launches four rockets that fly in a direct line. They deal Splash Damage on impact and apply a short EMP effect. The lower the target's HP, the more Bonus Damage the Ability will deal.",
+      "cooldownSeconds": 10,
+      "durationSeconds": null
+    }
+  },
+  "Mimicker": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 27,
+      "health": {
+        "rank1Level1": 9300,
+        "rank6Level7":176100
+      },
+      "ability": "Adaptation",
+      "abilitySummary": "Scans an enemy and gets a temporary boost based on their Role: Damage, Shield, Ø Stealth & Speed, + Repair.",
+      "cooldownSeconds": 9,
+      "durationSeconds": 8
+    }
+  },
+  "Blockhorn": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 19,
+      "health": {
+        "rank1Level1": 12000,
+        "rank6Level7":227300
+      },
+      "ability": "Barricade",
+      "abilitySummary": "Deploys an impassable Barricade which blocks enemy fire and most Abilities. Has an Amp Zone behind it, which increases the Damage dealt by allies within. Lasts until it hits 0 HP or the timer elapses.",
+      "cooldownSeconds": 9,
+      "durationSeconds": 7
+    }
+  },
+   "Solis": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 9000,
+        "rank6Level7":170400
+      },
+      "ability": "Optic override",
+      "abilitySummary": "Throws an orb, which applies the Blind effect on impact, overriding the vision of enemies within a radius. Blinded Mechs are unable to see and can't use Weapons or Abilities that require a target lock.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 1.5
+    }
+  },
+   "Salvor": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 24,
+      "health": {
+        "rank1Level1": 12000,
+        "rank6Level7":227300
+      },
+      "ability": "Regn shot",
+      "abilitySummary": "Locks onto any allied Mech and fires a projectile that heals a portion of their HP and partially heals Salvor. Ability has 3 charges. Hold in the Ability button to fire all projectiles quickly at a single target. Ability cannot restore Shield HP or heal through walls or obstacles.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 1.5
+    }
+  },
+  "Dreadnought": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 12000,
+        "rank6Level7":227300
+      },
+      "ability": "Wipe out",
+      "abilitySummary": "Rains down missiles in front of Dreadnought, which damages enemies within the area and applies an EMP effect. If this kills an enemy, Dreadnought's Speed increases and its Ability Cooldown is reset.",
+      "cooldownSeconds": 9,
+      "durationSeconds": 2
+    }
+  },
+   "Gatecrasher": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 21,
+      "health": {
+        "rank1Level1": 11700,
+        "rank6Level7":221600
+      },
+      "ability": "Ion Pod",
+      "abilitySummary": "Fires a Pod that sticks and causes an Ion Blast. When sticking to objects, it releases an Ion Beam that deals damage over time to enemies on the opposite side. When sticking to Mechs, there's no Beam.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 7
+    }
+  },
+   "Panther": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 7500,
+        "rank6Level7":119500
+      },
+      "ability": "Stasis Barrier",
+      "abilitySummary": "Deploys a barrier that blocks bullets and applies a slowing Stasis Effect to enemies that enter.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 10
+    }
+  },
+   "Guardian": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 16,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7":140700
+      },
+      "ability": "System Crash",
+      "abilitySummary": "Disables Weapons and puts Abilities on cooldown.",
+      "cooldownSeconds": 15,
+      "durationSeconds": null
+    }
+  },
+  "Arachnos": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 14,
+      "health": {
+        "rank1Level1": 9000,
+        "rank6Level7":120600
+      },
+      "ability": "Spider turret",
+      "abilitySummary": "Deploys a small destructible turret. When an enemy approaches it, the turret will activate and attack.",
+      "cooldownSeconds": 22,
+      "durationSeconds": 10
+    }
+  },
+   "Paragon": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 9000,
+        "rank6Level7":85400
+      },
+      "ability": "Boost",
+      "abilitySummary": "Redirects power to a Mech's drive systems for a quick burst of speed.",
+      "cooldownSeconds": 9,
+      "durationSeconds": 6
+    }
+  },
+  "Puma": {
+    "fields": {
+      "energyCapacity": {
+        "min": 8,
+        "max": 32
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 6000,
+        "rank6Level7":67600
+      },
+      "ability": "Shield wall",
+      "abilitySummary": "Deploys a static shield that blocks enemy projectiles until it expires or is destroyed.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 10
+    }
+  },
+  "Lacewing": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 26,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7": 198900
+      },
+      "ability": "Mine Jump",
+      "abilitySummary": "Leaps into the air, dropping a Mine at its position each time it jumps.",
+      "cooldownSeconds": 7,
+      "durationSeconds": null
+    }
+  },
+   "Nomad": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 9600,
+        "rank6Level7": 181800
+      },
+      "ability": "Chain Dash",
+      "abilitySummary": "Launches the Mech forward, causing it to temporarily take reduced Damage. If it directly hits a Mech, it deals Damage to it and has a short time within which it can Dash to Damage a different Mech.",
+      "cooldownSeconds": 8,
+      "durationSeconds": null
+    }
+  },
+   "Lancer": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 25,
+      "health": {
+        "rank1Level1": 9000,
+        "rank6Level7": 85400
+      },
+      "ability": "Jump Jets",
+      "abilitySummary": "Activates a powerful jump booster to reposition or avoid enemy fire.",
+      "cooldownSeconds": 5,
+      "durationSeconds": null
+    }
+  },
+  "Slingshot": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 6000,
+        "rank6Level7": 67500
+      },
+      "ability": "Force Dash",
+      "abilitySummary": "Launches this Mech forward. Colliding with any object creates an AOE Smash that deals damage to enemies in its vicinity.",
+      "cooldownSeconds": 6,
+      "durationSeconds": null
+    }
+  },
+   "Shadow": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 6000,
+        "rank6Level7": 80400
+      },
+      "ability": "Stealth",
+      "abilitySummary": "While active, the Mech moves faster and is ignored by enemy targeting systems.",
+      "cooldownSeconds": 8,
+      "durationSeconds": 12
+    }
+  },
+  "Tengu": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 27,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7": 140700
+      },
+      "ability": "Sky strike",
+      "abilitySummary": "Launches the Mech into the air, activating stealth systems so the Mech cannot be targeted. It also is immune to EMP Effects while airborne. On landing, deals heavy damage and applies a Stasis Effect in a radius.",
+      "cooldownSeconds": 7,
+      "durationSeconds": 5
+    }
+  },
+  "Redeemer": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7": 167300
+      },
+      "ability": "Backtrack",
+      "abilitySummary": "Returns this Mech to where it was standing moments ago and removes any Debuffs.",
+      "cooldownSeconds": 14,
+      "durationSeconds": 10
+    }
+  },
+  "Killshot": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 7500,
+        "rank6Level7": 119500
+      },
+      "ability": "Meele Dash",
+      "abilitySummary": "Launches this Mech forward at high speed. Colliding with any object creates an AOE Smash that deals significant damage to enemies in its vicinity.",
+      "cooldownSeconds": 6,
+      "durationSeconds": null
+    }
+  },
+  "Juggernaut": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 16,
+      "health": {
+        "rank1Level1": 13500,
+        "rank6Level7": 152200
+      },
+      "ability": "Personal shield",
+      "abilitySummary": "Activates a personal shield that protects the Mech from damage.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 12
+    }
+  },
+  "Ares": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 12000,
+        "rank6Level7": 160800
+      },
+      "ability": "Wide shield",
+      "abilitySummary": "Activates a portable shield that protects the Mech and allies from enemy fire.",
+      "cooldownSeconds": 12,
+      "durationSeconds": null
+    }
+  },
+  "Sentinel": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 19,
+      "health": {
+        "rank1Level1": 12800,
+        "rank6Level7": 203100
+      },
+      "ability": "Tall shield",
+      "abilitySummary": "Deploys a vertical barrier which can block arcing projectiles. Max Rank Bonus: Tall Shield regenerates faster as Sentinel takes Damage.",
+      "cooldownSeconds": 12,
+      "durationSeconds": null
+    }
+  },
+  "Vortex": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 14300,
+        "rank6Level7": 269900
+      },
+      "ability": "Nanobot Field",
+      "abilitySummary": "The Mech's Speed increases, and it forms a field of microscopic machines around itself, dealing continuous Damage to enemies and reducing Damage to the Mech and its Teammates.",
+      "cooldownSeconds": 13,
+      "durationSeconds": 8
+    }
+  },
+   "M.D.": {
+    "fields": {
+      "energyCapacity": {
+        "min": 4,
+        "max": 16
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 9000,
+        "rank6Level7": 101400
+      },
+      "ability": "Repair Field",
+      "abilitySummary": "Repairs damage to all friendly Mechs within the field radius.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 10
+    }
+  },
+  "Cheetah": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 8300,
+        "rank6Level7": 131400
+      },
+      "ability": "Mines",
+      "abilitySummary": "Drops a proximity mine on the battlefield. Each mine deals intense area damage when triggered.",
+      "cooldownSeconds": 6,
+      "durationSeconds": null
+    }
+  },
+  "Zephyr": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 7500,
+        "rank6Level7": 119500
+      },
+      "ability": "Shock pulse",
+      "abilitySummary": "Triggers an energy pulse, applying an EMP Effect that stops enemy Mechs from moving or attacking.",
+      "cooldownSeconds": 8,
+      "durationSeconds": 3
+    }
+  },
+  "Orion": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 23,
+      "health": {
+        "rank1Level1": 9800,
+        "rank6Level7": 155300
+      },
+      "ability": "Hunter Mark",
+      "abilitySummary": "Fire a tracking flare at an enemy Mech. If you hit, will apply a Marked Effect and a brief Stasis Effect. All Weapon attacks against Marked Mechs count as back hits, and also deal bonus Damage.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 10
+    }
+  },
+  "Hemlock": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 10800,
+        "rank6Level7": 204500
+      },
+      "ability": "ECM shot",
+      "abilitySummary": "Applies the Daze effect, disabling its target after a short delay. If the target is damaged, Daze is replaced by a short EMP effect. The total duration never exceeds the Daze Duration stat.",
+      "cooldownSeconds": 16,
+      "durationSeconds": 6
+    }
+  },
+   "Brickhouse": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 14,
+      "health": {
+        "rank1Level1": 12800,
+        "rank6Level7": 241500
+      },
+      "ability": "Overcharger",
+      "abilitySummary": "Amplify your weapon systems. Works even better on nearby allies.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 10
+    }
+  },
+  "Citadel": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 19,
+      "health": {
+        "rank1Level1": 14300,
+        "rank6Level7": 269900
+      },
+      "ability": "Seismic field",
+      "abilitySummary": "Creates a zone that reduces enemy speed and prevents activation of their movement Abilities. Receives a speed boost and shield, which gains HP for each enemy in the zone (up to 3). If Shield breaks, Ability Cooldown is reduced. While active, the duration of Stasis, EMP or Daze on Citadel is reduced.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 8
+    }
+  },
+  "Stalker": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7": 140700
+      },
+      "ability": "Predator Drive",
+      "abilitySummary": "Overloads core amplifiers, causing the Mech to deal - and take - more damage. Also recovers some HP for each enemy destroyed.",
+      "cooldownSeconds": 9,
+      "durationSeconds": 9
+    }
+  },
+   "Aegis": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 13500,
+        "rank6Level7": 215100
+      },
+      "ability": "Dome Shield",
+      "abilitySummary": "Deploys a dome which blocks enemy weapons and most abilities. The Dome Shield disappears when its HP reaches 0 or when the timer runs out.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 10
+    }
+  },
+    "Bastion": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 18,
+      "health": {
+        "rank1Level1": 15000,
+        "rank6Level7": 284100
+      },
+      "ability": "Blast Shield",
+      "abilitySummary": "Activates a ring shield around the Mech to absorb damage. When the shield HP hits zero, it releases a spherical explosion that deals damage and applies an EMP debuff to enemy Mechs within its radius.",
+      "cooldownSeconds": 16,
+      "durationSeconds": null
+    }
+  },
+   "Seeker": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 10200,
+        "rank6Level7": 193200
+      },
+      "ability": "Warp",
+      "abilitySummary": "Teleports to an enemy within range. While teleporting, Seeker cannot take Damage. On arrival, Seeker activates a personal Shield and deals Bonus Damage for a short time before being teleported back.",
+      "cooldownSeconds": 8,
+      "durationSeconds": 7
+    }
+  },
+   "Parasite": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 20,
+      "health": {
+        "rank1Level1": 13800,
+        "rank6Level7": 261300
+      },
+      "ability": "Redirection",
+      "abilitySummary": "Locks onto an enemy in front and links with it. While active, Parasite redirects a percentage of the Damage it receives to the linked enemy. Parasite also receives less Damage.",
+      "cooldownSeconds": 11,
+      "durationSeconds": 12
+    }
+  },
+   "Blizzfrost": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 9600,
+        "rank6Level7": 181800
+      },
+      "ability": "Icy Grip",
+      "abilitySummary": "Creates a zone that freezes enemies and makes Blizzfrost immune to Stasis. Frozen enemies take Damage, and can't move or use movement Abilities. The more enemies frozen, the less Damage Blizzfrost takes (scales up to 2). If no enemies are frozen, Blizzfrost takes less Damage and gets a Speed boost.",
+      "cooldownSeconds": 7,
+      "durationSeconds": 5
+    }
+  },
+   "Biform": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 23,
+      "health": {
+        "rank1Level1": 12300,
+        "rank6Level7": 232900
+      },
+      "ability": "Paradigm shift",
+      "abilitySummary": "Heals Biform, slows its Speed, fills a progress bar, and fires a beam to heal allies and harm enemies. When progress bar is full, beam power grows, Speed is restored and Ability Duration increases.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 4
+    }
+  },
+    "Tailsting": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 10200,
+        "rank6Level7": 193200
+      },
+      "ability": "Signal Jammer",
+      "abilitySummary": "Fires a sphere that applies the Restrict status effect on a hit. While under this effect, enemies can't activate their Ability or use Weapons, and they receive increased Damage. A % of Damage also bypasses enemy Shields. Targets are prevented from rotating the top part of their Mech.",
+      "cooldownSeconds": 12,
+      "durationSeconds": 4
+    }
+  },
+ "SilverThorn": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 22,
+      "health": {
+        "rank1Level1": 11700,
+        "rank6Level7": 221600
+      },
+      "ability": "Blade Burst",
+      "abilitySummary": "Locks onto a target and fires five blades, damaging and slowing it on a hit. While the blades are embedded, most of the Damage dealt bypasses enemy Shields and Mods for a short time. As the blades retract they deal Splash Damage, which is split between the Mech's HP and any Shields/Mods.",
+      "cooldownSeconds": 10,
+      "durationSeconds": 3.5
+    }
+  },
+  "VoidGhost": {
+    "fields": {
+      "energyCapacity": {
+        "min": 6,
+        "max": 24
+      },
+      "speedKph": 29,
+      "health": {
+        "rank1Level1": 10500,
+        "rank6Level7": 198900
+      },
+      "ability": "Glitched Out",
+      "abilitySummary": "Base: Becomes Immaterial. Cannot use Weapons or take DMG and gains a Speed boost. Rank 5: Can use Ability again during the Recast Time. Rank 6: Gets a Weapon DMG boost during the Recast Time. Max Rank: If an enemy is killed by the Recast Time Weapon DMG boost, a % of Voidghost's Max HP is restored.",
+      "cooldownSeconds": 14,
+      "durationSeconds": 4
     }
   }
 }
