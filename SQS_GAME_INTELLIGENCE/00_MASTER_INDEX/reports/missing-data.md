@@ -1,13 +1,13 @@
 # Data quality and missing-data report
 
-Generated 2026-12-11T14:04:08.448Z. These counts describe captured repository records only. They are not claims of exhaustive game coverage.
+Generated 2026-12-12T10:20:11.582Z. These counts describe captured repository records only. They are not claims of exhaustive game coverage.
 
 ## Coverage
 
-- Captured records: 240
-- Entire-record verified: 76 (31.7%)
-- Field evidence entries: 1022
-- Verified field entries: 217 (21.2%)
+- Captured records: 242
+- Entire-record verified: 76 (31.4%)
+- Field evidence entries: 1028
+- Verified field entries: 217 (21.1%)
 - Sources in registry: 40
 - Exact upgrade transitions: 0
 
@@ -19,7 +19,7 @@ Generated 2026-12-11T14:04:08.448Z. These counts describe captured repository re
 | gearHubTier | 8 | 1 |
 | implant | 5 | 0 |
 | map | 48 | 45 |
-| mech | 47 | 0 |
+| mech | 49 | 0 |
 | mod | 7 | 0 |
 | pilot | 36 | 0 |
 | rarity | 5 | 5 |
@@ -32,7 +32,7 @@ Generated 2026-12-11T14:04:08.448Z. These counts describe captured repository re
 - **gameMode:** 6 records have one or more missing required fields. description (6), rules (6), playerCount (6), maps (6)
 - **implant:** 5 records have one or more missing required fields. levelProgression (5)
 - **map:** 48 records have one or more missing required fields. environment (45), objectives (48), tacticalNotes (48), availableModes (1)
-- **mech:** 47 records have one or more missing required fields. energyCapacity (47), health (47), speed (47), weaponSlots (47), ability (47)
+- **mech:** 49 records have one or more missing required fields. energyCapacity (49), health (49), speed (49), weaponSlots (49), ability (49)
 - **mod:** 7 records have one or more missing required fields. levelEffects (7), healthOrProtectionStatistics (7)
 - **pilot:** 36 records have one or more missing required fields. ability (36), implantSlots (36), rankProgression (36), levelProgression (36)
 - **skin:** 1 records have one or more missing required fields. acquisition (1)

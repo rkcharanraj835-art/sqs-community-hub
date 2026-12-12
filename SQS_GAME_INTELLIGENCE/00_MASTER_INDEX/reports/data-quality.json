@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T14:04:08.448Z",
-  "totalRecords": 240,
+  "generatedAt": "2026-12-12T10:20:11.582Z",
+  "totalRecords": 242,
   "recordsByEntity": {
-    "mech": 47,
+    "mech": 49,
     "weaponCategory": 9,
     "weapon": 54,
     "pilot": 36,
@@ -18,7 +18,7 @@
   },
   "verificationByEntity": {
     "mech": {
-      "COMMUNITY_REPORTED": 45,
+      "COMMUNITY_REPORTED": 47,
       "PARTIALLY_VERIFIED": 2
     },
     "weaponCategory": {
@@ -65,34 +65,34 @@
     }
   },
   "byStatus": {
-    "COMMUNITY_REPORTED": 128,
+    "COMMUNITY_REPORTED": 130,
     "PARTIALLY_VERIFIED": 36,
     "VERIFIED_COMMUNITY": 54,
     "VERIFIED_OFFICIAL": 22
   },
-  "recordVerificationPercent": 31.7,
-  "totalFieldEvidence": 1022,
+  "recordVerificationPercent": 31.4,
+  "totalFieldEvidence": 1028,
   "fieldsByStatus": {
-    "COMMUNITY_REPORTED": 388,
+    "COMMUNITY_REPORTED": 394,
     "VERIFIED_OFFICIAL": 137,
     "VERIFIED_COMMUNITY": 80,
     "MISSING": 369,
     "PARTIALLY_VERIFIED": 20,
     "UNVERIFIED": 28
   },
-  "fieldVerificationPercent": 21.2,
+  "fieldVerificationPercent": 21.1,
   "sourceCount": 40,
   "exactUpgradeTransitions": 0,
   "missingUpgradeProgressions": 149,
   "missingByEntity": {
     "mech": {
-      "records": 47,
+      "records": 49,
       "missingFields": {
-        "energyCapacity": 47,
-        "health": 47,
-        "speed": 47,
-        "weaponSlots": 47,
-        "ability": 47
+        "energyCapacity": 49,
+        "health": 49,
+        "speed": 49,
+        "weaponSlots": 49,
+        "ability": 49
       }
     },
     "weapon": {

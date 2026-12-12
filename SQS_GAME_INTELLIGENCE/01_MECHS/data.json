@@ -38,6 +38,83 @@
       "checkedAt": "2026-12-10",
       "status": "COMMUNITY_REPORTED"
     },
+
+    {
+      "id": "mech-voidghost",
+      "name": "Voidghost",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+
+    {
+      "id": "mech-tailstring",
+      "name": "Tailstring",
+      "entityType": "mech",
+      "fields": {
+        "kind": {
+          "value": "Mech",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "rarity": {
+          "value": "Common",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        },
+        "role": {
+          "value": "Attacker",
+          "status": "COMMUNITY_REPORTED",
+          "sourceIds": [
+            "source-mecharena-wiki-gg-wiki-mechs"
+          ],
+          "notes": null
+        }
+      },
+      "sources": [
+        "source-mecharena-wiki-gg-wiki-mechs"
+      ],
+      "gameVersion": null,
+      "checkedAt": "2026-12-10",
+      "status": "COMMUNITY_REPORTED"
+    },
+
     {
       "id": "mech-lancer",
       "name": "Lancer",
