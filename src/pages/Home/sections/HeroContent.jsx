@@ -13,9 +13,9 @@ function HeroContent() {
       </p>
 
       <h1 className="sqs-display max-w-xl text-[clamp(4.2rem,10vw,8.5rem)] leading-[0.79] text-[#f2f5ff]">
-        Built for
-        <span className="mt-2 block text-sky-300">the next</span>
-        <span className="block">deploy.</span>
+        Dominate the
+        <span className="mt-2 block text-sky-300">battle</span>
+        <span className="block">field.</span>
       </h1>
 
       <p className="mt-8 max-w-lg text-base leading-7 text-[#9ba9c0] sm:text-lg sm:leading-8">
