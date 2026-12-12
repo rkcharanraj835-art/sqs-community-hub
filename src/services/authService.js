@@ -2,7 +2,7 @@ import { supabase } from "../lib/supabase";
 
 function requireSupabase() {
   if (!supabase) {
-    throw new Error("Member sign-in is unavailable because this deployment is missing its Supabase configuration.");
+    throw new Error("");
   }
 }
 

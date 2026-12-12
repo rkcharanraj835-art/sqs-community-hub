@@ -43,7 +43,7 @@ export function AuthProvider({ children }) {
 
   useEffect(() => {
     if (!supabaseConfigured) {
-      setAuthError("Member sign-in is not configured for this deployment.");
+      setAuthError("");
       setLoading(false);
       return undefined;
     }
@@ -110,7 +110,7 @@ export function AuthProvider({ children }) {
         if (active) {
           setUser(null);
           setProfile(null);
-          setAuthError("Member sign-in could not be checked. Refresh the page to try again.");
+          setAuthError("");
           setLoading(false);
         }
       });
