@@ -6,6 +6,7 @@ export const navigation = [
   { name: "Community", path: "/community" },
   { name: "Our Squad", path: "/gallery" },
   { name: "Clan", path: "/clan" },
+  { name: "Calculators", path: "/calculators" },
 ];
 
 export const footerNavigation = [

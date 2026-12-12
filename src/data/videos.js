@@ -5,7 +5,7 @@ const creators = [
     role: "Founder • SQS",
     channel: "https://youtube.com/@blacksquare-sqs?si=P7R_dH3e6KVgHA5B",
     thumbnail: "/thumbnails/blacksquare.png",
-    subscribers: "100+",
+    subscribers: "120+",
   },
 
   {
@@ -14,7 +14,7 @@ const creators = [
     role: "Content Creator",
     channel: "https://youtube.com/@origin_ma_tamil?si=Fyqjxy0KwR-JWTxc",
     thumbnail: "/thumbnails/thiru.png",
-    subscribers: "100+",
+    subscribers: "170+",
   },
 
   {
@@ -23,7 +23,7 @@ const creators = [
     role: "Content Creator",
     channel: "https://youtube.com/@wutenderashtamil?si=Xu32lc0DrX07BTDd",
     thumbnail: "/thumbnails/tender.png",
-    subscribers: "2.3k+",
+    subscribers: "5.81k+",
   },
    /* {
     id: 4,
