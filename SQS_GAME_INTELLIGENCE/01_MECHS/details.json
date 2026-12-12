@@ -1,5 +1,51 @@
+
 {
-  "Surge": { "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Surge", "status": "COMMUNITY_REPORTED", "fields": { "energyCapacity": { "min": null, "max": null }, "speedKph": null, "health": { "rank1Level1": null, "rank6Level7": null }, "ability": "Storm Dash", "abilitySummary": "Dash and EMP effect; exact current duration, cooldown and damage not confirmed in the official source inspected.", "cooldownSeconds": null, "durationSeconds": null } },
-  "Eclipse": { "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Eclipse", "status": "COMMUNITY_REPORTED", "fields": { "energyCapacity": { "min": null, "max": null }, "speedKph": null, "health": { "rank1Level1": null, "rank6Level7": null }, "ability": "Phase Cloak", "abilitySummary": "Ability summary from prior catalog; independently recheck current version before publishing numeric/mechanical details.", "cooldownSeconds": null, "durationSeconds": null } },
-  "Fortshell": { "sourceUrl": "https://company.plarium.com/en/articles/mech-arena-launches-winter-season-frosty-faire/", "status": "PARTIALLY_VERIFIED", "fields": { "energyCapacity": null, "health": null, "ability": "Vault Shield", "abilitySummary": "Official release article named the Mech; detailed ability values not extracted in this research pass." } }
+  "Surge": {
+    "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Surge",
+    "status": "COMMUNITY_REPORTED",
+    "fields": {
+      "energyCapacity": {
+        "min": null,
+        "max": null
+      },
+      "speedKph": null,
+      "health": {
+        "rank1Level1": null,
+        "rank6Level7": null
+      },
+      "ability": "Storm Dash",
+      "abilitySummary": "Dash and EMP effect; exact current duration, cooldown and damage not confirmed in the official source inspected.",
+      "cooldownSeconds": null,
+      "durationSeconds": null
+    }
+  },
+  "Eclipse": {
+    "sourceUrl": "https://mecharena.wiki.gg/wiki/Mech:Eclipse",
+    "status": "COMMUNITY_REPORTED",
+    "fields": {
+      "energyCapacity": {
+        "min": null,
+        "max": null
+      },
+      "speedKph": null,
+      "health": {
+        "rank1Level1": null,
+        "rank6Level7": null
+      },
+      "ability": "Phase Cloak",
+      "abilitySummary": "Ability summary from prior catalog; independently recheck current version before publishing numeric/mechanical details.",
+      "cooldownSeconds": null,
+      "durationSeconds": null
+    }
+  },
+  "Fortshell": {
+    "sourceUrl": "https://company.plarium.com/en/articles/mech-arena-launches-winter-season-frosty-faire/",
+    "status": "PARTIALLY_VERIFIED",
+    "fields": {
+      "energyCapacity": null,
+      "health": null,
+      "ability": "Vault Shield",
+      "abilitySummary": "Official release article named the Mech; detailed ability values not extracted in this research pass."
+    }
+  }
 }
