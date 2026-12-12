@@ -1,4 +1,8 @@
+
 {
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "rewrites": [
     {
       "source": "/currencies",
@@ -85,7 +89,7 @@
       "destination": "/planner/index.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/|.*\\.).*)",
       "destination": "/index.html"
     }
   ],
