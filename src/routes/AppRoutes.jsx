@@ -16,19 +16,43 @@ const Intel = lazy(() => import("../pages/Intel/Intel"));
 const CompetitiveIntel = lazy(() => import("../pages/Intel/CompetitiveIntel"));
 const Planner = lazy(() => import("../pages/Planner/Planner"));
 const GameDatabasePage = lazy(() => import("../pages/Database/GameDatabasePage"));
-const DatabaseLanding = lazy(() => import("../pages/Database/GameDatabasePage").then((module) => ({ default: module.DatabaseLanding })));
+const DatabaseLanding = lazy(() =>
+  import("../pages/Database/GameDatabasePage").then((module) => ({
+    default: module.DatabaseLanding,
+  }))
+);
 const UpgradeCalculator = lazy(() => import("../pages/Calculators/UpgradeCalculator"));
-const CalculatorLanding = lazy(() => import("../pages/Calculators/UpgradeCalculator").then((module) => ({ default: module.CalculatorLanding })));
+const CalculatorLanding = lazy(() =>
+  import("../pages/Calculators/UpgradeCalculator").then((module) => ({
+    default: module.CalculatorLanding,
+  }))
+);
 const ResourcePlanner = lazy(() => import("../pages/Calculators/ResourcePlanner"));
 const HangarBuilder = lazy(() => import("../pages/Planner/HangarBuilder"));
-const CompareHangars = lazy(() => import("../pages/Planner/HangarBuilder").then((module) => ({ default: module.CompareHangars })));
+const CompareHangars = lazy(() =>
+  import("../pages/Planner/HangarBuilder").then((module) => ({
+    default: module.CompareHangars,
+  }))
+);
 const NotFound = lazy(() => import("../pages/NotFound/NotFound"));
-const Admin = lazy(() => import("../pages/Admin/Admin"));
-const AdminLogin = lazy(() => import("../pages/Admin/AdminLogin"));
-const GameDataAdmin = lazy(() => import("../pages/Admin/GameDataAdmin"));
 const ProfilePage = lazy(() => import("../features/profile/pages/ProfilePage"));
 const FeedPage = lazy(() => import("../features/feed/pages/FeedPage"));
 const Dashboard = lazy(() => import("../features/dashboard/pages/Dashboard"));
+
+const DATABASE_CATEGORIES = [
+  "mechs",
+  "weapons",
+  "pilots",
+  "implants",
+  "mods",
+  "maps",
+  "game-modes",
+  "skins",
+  "currencies",
+  "rarities",
+  "gear-hub",
+  "weapon-categories",
+];
 
 function RouteLoading() {
   return (
@@ -73,16 +97,20 @@ function AppRoutes() {
         <Route path="/strategies" element={<CompetitiveIntel />} />
         <Route path="/counters" element={<CompetitiveIntel />} />
         <Route path="/guides" element={<CompetitiveIntel />} />
-        {["mechs", "weapons", "pilots", "implants", "mods", "maps", "game-modes", "skins", "currencies", "rarities", "gear-hub", "weapon-categories"].map((category) => (
-          <Route key={category} path={`/${category}`} element={<GameDatabasePage category={category} />} />
+        {DATABASE_CATEGORIES.map((category) => (
+          <Route
+            key={category}
+            path={`/${category}`}
+            element={<GameDatabasePage category={category} />}
+          />
         ))}
-        {["mechs", "weapons", "pilots", "implants", "mods", "maps", "game-modes", "skins", "currencies", "rarities", "gear-hub", "weapon-categories"].map((category) => (
-          <Route key={`${category}-detail`} path={`/${category}/:slug`} element={<GameDatabasePage category={category} />} />
+        {DATABASE_CATEGORIES.map((category) => (
+          <Route
+            key={`${category}-detail`}
+            path={`/${category}/:slug`}
+            element={<GameDatabasePage category={category} />}
+          />
         ))}
-        <Route path="/admin" element={<AdminLogin />} />
-        {/* Admin verifies its Firebase session and allowlist internally. */}
-        <Route path="/admin/dashboard" element={<Admin />} />
-        <Route path="/admin/game-data" element={<GameDataAdmin />} />
         <Route
           path="/profile"
           element={
