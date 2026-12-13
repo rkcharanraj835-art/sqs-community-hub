@@ -14,6 +14,6 @@ export const footerNavigation = [
   { name: "About SQS", path: "/about" },
   { name: "Rewards", path: "/rewards" },
   { name: "Videos", path: "/videos" },
-  { name: "Resources & Skins", path: "/news" },
+  { name: "Legendary Skins", path: "/skin" },
   { name: "Loadout Planner", path: "/planner" },
 ];
