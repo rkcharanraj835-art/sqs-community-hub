@@ -77,7 +77,9 @@ function FieldList({ fields, hideEmpty = false }) {
 }
 
 function MechDetails({ gear }) {
-  const stats = mechDetailsByName[gear.name]?.stats;
+  const stats =
+  mechDetailsByName[gear.name]?.stats ||
+  mechDetailsByName[gear.name.toLowerCase().replace(/[^a-z0-9]/g, "")]?.stats;
   return (
     <>
       {stats?.abilitySummary && <p className="mb-5 text-sm leading-6 text-[#c5d0e2]">{stats.abilitySummary}</p>}
