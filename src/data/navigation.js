@@ -1,7 +1,7 @@
 export const navigation = [
   { name: "Home", path: "/" },
   { name: "Game Intel", path: "/intel" },
-  { name: "Database", path: "/database" },
+  { name: "Skins", path: "/skin" },
   { name: "Events", path: "/events" },
   { name: "Community", path: "/community" },
   { name: "Our Squad", path: "/gallery" },
