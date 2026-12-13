@@ -66,7 +66,7 @@ const groupRules = [
       "database",
       "calculators",
       "loadout planner",
-      "resources & skins",
+      "legendary skins",
     ],
   },
   {
