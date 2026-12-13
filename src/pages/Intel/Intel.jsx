@@ -1,4 +1,4 @@
-import {
+﻿import {
   useDeferredValue,
   useEffect,
   useMemo,
@@ -188,7 +188,7 @@ function formatValue(value) {
   if (value && typeof value === "object") {
     return Object.entries(value)
       .map(([key, inner]) => `${humanize(key)}: ${formatValue(inner)}`)
-      .join(" · ");
+      .join(" ┬╖ ");
   }
 
   if (typeof value === "boolean") return value ? "Yes" : "No";
@@ -394,7 +394,7 @@ function EntryRow({ item, selected, compared, onSelect, onCompare }) {
           </span>
           <span className="block truncate text-xs text-slate-400">
             <span className={style.text}>{item.kind}</span>
-            {" · "}
+            {" ┬╖ "}
             {subLine(item)}
           </span>
         </span>
@@ -520,7 +520,7 @@ function DetailsPanel({ item, onClose }) {
         [
           "Energy",
           stats.energyCapacity
-            ? `${stats.energyCapacity.min}–${stats.energyCapacity.max}`
+            ? `${stats.energyCapacity.min}ΓÇô${stats.energyCapacity.max}`
             : null,
         ],
         ["Health R1 / L1", stats.health?.rank1Level1?.toLocaleString()],
@@ -666,7 +666,7 @@ function ComparePanel({ items, onClose, onClear }) {
                     <td key={entryKey(item)} className="p-3 text-slate-100">
                       {item[key] !== undefined && item[key] !== null && item[key] !== ""
                         ? formatValue(item[key])
-                        : "—"}
+                        : "ΓÇö"}
                     </td>
                   ))}
                 </tr>
@@ -1056,7 +1056,7 @@ export default function Intel({ initialCategory = "all" }) {
                   onKeyDown={(event) => {
                     if (event.key === "Enter") saveSearch(query);
                   }}
-                  placeholder={`Search ${currentLabel.toLowerCase() || "everything"}…  ( / )`}
+                  placeholder={`Search ${currentLabel.toLowerCase() || "everything"}ΓÇª  ( / )`}
                   className="min-h-12 w-full rounded-lg border border-white/10 bg-[#111827] pl-11 pr-11 text-base text-white outline-none placeholder:text-slate-500 focus:border-sky-300/60 sm:text-sm"
                 />
 
@@ -1165,7 +1165,7 @@ export default function Intel({ initialCategory = "all" }) {
                 {results.length === 1 ? "record" : "records"}
                 {hasFilters && (
                   <>
-                    {" · "}
+                    {" ┬╖ "}
                     <button
                       type="button"
                       onClick={clearFilters}
@@ -1245,7 +1245,7 @@ export default function Intel({ initialCategory = "all" }) {
                   onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
                   className={`mt-5 min-h-12 w-full rounded-xl border border-sky-300/30 text-sm font-semibold text-sky-200 hover:bg-sky-300/10 ${focusRing}`}
                 >
-                  Showing {visibleCount} of {results.length} · Show more
+                  Showing {visibleCount} of {results.length} ┬╖ Show more
                 </button>
               </>
             )}

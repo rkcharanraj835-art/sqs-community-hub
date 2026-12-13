@@ -98,7 +98,7 @@
       "ability": "Foul play",
       "abilitySummary": "Targets an enemy Mech, even through walls, to disable its Weapons and put its Ability on Cooldown. The time this takes to come into effect depends on how far the target is. Any other enemies within a certain radius of the target are also affected.",
       "cooldownSeconds": 15,
-      "durationSeconds": null
+      "range": 60
     }
   },
    "Volti": {
@@ -781,7 +781,7 @@
       "durationSeconds": 4
     }
   },
-    "Tailsting": {
+    "Tailstring": {
     "fields": {
       "energyCapacity": {
         "min": 6,
@@ -815,7 +815,7 @@
       "durationSeconds": 3.5
     }
   },
-  "VoidGhost": {
+  "Voidghost": {
     "fields": {
       "energyCapacity": {
         "min": 6,
