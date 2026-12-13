@@ -62,7 +62,7 @@ const iconRules = [
   [/implant/, Cpu],
   [/calc/, Calculator],
   [/guide|learn|wiki|help/, BookOpen],
-  [/news|blog|update|patch/, Newspaper],
+  [/skin|blog|update|patch/, Newspaper],
   [/event|tournament|league|rank|leaderboard/, Trophy],
   [/team|squad|clan|member|player/, Users],
   [/feed/, Rss],

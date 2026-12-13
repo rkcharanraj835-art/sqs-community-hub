@@ -12,11 +12,11 @@ function Dashboard() {
     setLoading(true);
     setError(false);
     try {
-      const [members, clans, events, news, rewards, gallery] = await Promise.all([
+      const [members, clans, events, skin, rewards, gallery] = await Promise.all([
         getDocs(collection(db, "members")),
         getDocs(collection(db, "clans")),
         getDocs(collection(db, "events")),
-        getDocs(collection(db, "news")),
+        getDocs(collection(db, "skin")),
         getDocs(collection(db, "rewards")),
         getDocs(collection(db, "gallery")),
       ]);
@@ -24,7 +24,7 @@ function Dashboard() {
         members: members.size,
         clans: clans.size,
         events: events.size,
-        news: news.size,
+        skin: skin.size,
         rewards: rewards.size,
         gallery: gallery.size,
       });
@@ -60,8 +60,8 @@ function Dashboard() {
       color: "from-pink-500 to-purple-500",
     },
     {
-      title: "News",
-      value: stats.news,
+      title: "Skin",
+      value: stats.skin,
       color: "from-red-500 to-rose-500",
     },
     {

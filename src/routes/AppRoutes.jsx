@@ -10,7 +10,7 @@ const Rewards = lazy(() => import("../pages/Rewards/Rewards"));
 const Community = lazy(() => import("../pages/Community/Community"));
 const Gallery = lazy(() => import("../pages/Gallery/Gallery"));
 const Videos = lazy(() => import("../pages/Videos/Videos"));
-const News = lazy(() => import("../pages/News/News"));
+const Skin = lazy(() => import("../pages/Skin/Skin"));
 const Clan = lazy(() => import("../pages/Clan/Clan"));
 const Intel = lazy(() => import("../pages/Intel/Intel"));
 const CompetitiveIntel = lazy(() => import("../pages/Intel/CompetitiveIntel"));
@@ -57,7 +57,7 @@ function AppRoutes() {
         <Route path="/community" element={<Community />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/videos" element={<Videos />} />
-        <Route path="/news" element={<News />} />
+        <Route path="/skin" element={<Skin />} />
         <Route path="/clan" element={<Clan />} />
         <Route path="/intel" element={<Intel />} />
         <Route path="/planner" element={<Planner />} />

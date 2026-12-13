@@ -73,8 +73,8 @@
       "destination": "/videos/index.html"
     },
     {
-      "source": "/news",
-      "destination": "/news/index.html"
+      "source": "/skin",
+      "destination": "/skin/index.html"
     },
     {
       "source": "/clan",

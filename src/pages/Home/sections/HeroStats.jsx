@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const destinations = [
   { icon: CalendarDays, index: "01", title: "Event desk", note: "Schedules & updates", to: "/events" },
   { icon: Users, index: "02", title: "Squad roster", note: "Clans & pilots", to: "/gallery" },
-  { icon: Wrench, index: "03", title: "Mech archive", note: "Community resources", to: "/news" },
+  { icon: Wrench, index: "03", title: "Mech archive", note: "Community resources", to: "/skin" },
   { icon: Radio, index: "04", title: "SQS channels", note: "Creators & community", to: "/community" },
 ];
 
