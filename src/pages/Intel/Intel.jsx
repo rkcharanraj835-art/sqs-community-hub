@@ -520,8 +520,8 @@ function DetailsPanel({ item, onClose }) {
         [
           "Energy",
           stats.energyCapacity
-            ? `${stats.energyCapacity.min}ΓÇô${stats.energyCapacity.max}`
-            : null,
+          ? `${stats.energyCapacity.min}\u2013${stats.energyCapacity.max}`
+          : null,
         ],
         ["Health R1 / L1", stats.health?.rank1Level1?.toLocaleString()],
         ["Health R6 / L7", stats.health?.rank6Level7?.toLocaleString()],
@@ -666,7 +666,7 @@ function ComparePanel({ items, onClose, onClear }) {
                     <td key={entryKey(item)} className="p-3 text-slate-100">
                       {item[key] !== undefined && item[key] !== null && item[key] !== ""
                         ? formatValue(item[key])
-                        : "ΓÇö"}
+                        : "\u2014"}
                     </td>
                   ))}
                 </tr>
@@ -1056,7 +1056,7 @@ export default function Intel({ initialCategory = "all" }) {
                   onKeyDown={(event) => {
                     if (event.key === "Enter") saveSearch(query);
                   }}
-                  placeholder={`Search ${currentLabel.toLowerCase() || "everything"}ΓÇª  ( / )`}
+                  placeholder={`Search ${currentLabel.toLowerCase() || "everything"}\u2026  ( / )`}
                   className="min-h-12 w-full rounded-lg border border-white/10 bg-[#111827] pl-11 pr-11 text-base text-white outline-none placeholder:text-slate-500 focus:border-sky-300/60 sm:text-sm"
                 />
 
@@ -1165,7 +1165,7 @@ export default function Intel({ initialCategory = "all" }) {
                 {results.length === 1 ? "record" : "records"}
                 {hasFilters && (
                   <>
-                    {" ┬╖ "}
+                    {" \u00B7 "}
                     <button
                       type="button"
                       onClick={clearFilters}
