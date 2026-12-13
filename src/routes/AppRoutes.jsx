@@ -1,8 +1,10 @@
+
 import { lazy, Suspense } from "react";
 import { Route, Routes } from "react-router-dom";
 
 import ProtectedRoute from "./ProtectedRoute";
 
+// Main pages
 const Home = lazy(() => import("../pages/Home/Home"));
 const About = lazy(() => import("../pages/About/About"));
 const Events = lazy(() => import("../pages/Events/Events"));
@@ -12,33 +14,61 @@ const Gallery = lazy(() => import("../pages/Gallery/Gallery"));
 const Videos = lazy(() => import("../pages/Videos/Videos"));
 const Skin = lazy(() => import("../pages/Skin/Skin"));
 const Clan = lazy(() => import("../pages/Clan/Clan"));
+
+// Unified Game Intelligence
 const Intel = lazy(() => import("../pages/Intel/Intel"));
-const CompetitiveIntel = lazy(() => import("../pages/Intel/CompetitiveIntel"));
+
+// Competitive Intelligence
+const CompetitiveIntel = lazy(() =>
+  import("../pages/Intel/CompetitiveIntel")
+);
+
+// Planner
 const Planner = lazy(() => import("../pages/Planner/Planner"));
-const GameDatabasePage = lazy(() => import("../pages/Database/GameDatabasePage"));
-const DatabaseLanding = lazy(() =>
-  import("../pages/Database/GameDatabasePage").then((module) => ({
-    default: module.DatabaseLanding,
-  }))
+
+const HangarBuilder = lazy(() =>
+  import("../pages/Planner/HangarBuilder")
 );
-const UpgradeCalculator = lazy(() => import("../pages/Calculators/UpgradeCalculator"));
-const CalculatorLanding = lazy(() =>
-  import("../pages/Calculators/UpgradeCalculator").then((module) => ({
-    default: module.CalculatorLanding,
-  }))
-);
-const ResourcePlanner = lazy(() => import("../pages/Calculators/ResourcePlanner"));
-const HangarBuilder = lazy(() => import("../pages/Planner/HangarBuilder"));
+
 const CompareHangars = lazy(() =>
   import("../pages/Planner/HangarBuilder").then((module) => ({
     default: module.CompareHangars,
   }))
 );
-const NotFound = lazy(() => import("../pages/NotFound/NotFound"));
-const ProfilePage = lazy(() => import("../features/profile/pages/ProfilePage"));
-const FeedPage = lazy(() => import("../features/feed/pages/FeedPage"));
-const Dashboard = lazy(() => import("../features/dashboard/pages/Dashboard"));
 
+// Calculators
+const UpgradeCalculator = lazy(() =>
+  import("../pages/Calculators/UpgradeCalculator")
+);
+
+const CalculatorLanding = lazy(() =>
+  import("../pages/Calculators/UpgradeCalculator").then((module) => ({
+    default: module.CalculatorLanding,
+  }))
+);
+
+const ResourcePlanner = lazy(() =>
+  import("../pages/Calculators/ResourcePlanner")
+);
+
+// Authentication and user features
+const NotFound = lazy(() =>
+  import("../pages/NotFound/NotFound")
+);
+
+const ProfilePage = lazy(() =>
+  import("../features/profile/pages/ProfilePage")
+);
+
+const FeedPage = lazy(() =>
+  import("../features/feed/pages/FeedPage")
+);
+
+const Dashboard = lazy(() =>
+  import("../features/dashboard/pages/Dashboard")
+);
+
+// Game Intelligence categories
 const DATABASE_CATEGORIES = [
   "mechs",
   "weapons",
@@ -54,6 +84,7 @@ const DATABASE_CATEGORIES = [
   "weapon-categories",
 ];
 
+// Loading screen
 function RouteLoading() {
   return (
     <div
@@ -74,6 +105,8 @@ function AppRoutes() {
   return (
     <Suspense fallback={<RouteLoading />}>
       <Routes>
+
+        {/* Main pages */}
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/events" element={<Events />} />
@@ -83,34 +116,121 @@ function AppRoutes() {
         <Route path="/videos" element={<Videos />} />
         <Route path="/skin" element={<Skin />} />
         <Route path="/clan" element={<Clan />} />
-        <Route path="/intel" element={<Intel />} />
-        <Route path="/planner" element={<Planner />} />
-        <Route path="/hangar-builder" element={<HangarBuilder />} />
-        <Route path="/builds" element={<HangarBuilder />} />
-        <Route path="/compare-builds" element={<CompareHangars />} />
-        <Route path="/database" element={<DatabaseLanding />} />
-        <Route path="/calculators" element={<CalculatorLanding />} />
-        <Route path="/calculators/resources" element={<ResourcePlanner />} />
-        <Route path="/calculators/:kind" element={<UpgradeCalculator />} />
-        <Route path="/meta" element={<CompetitiveIntel />} />
-        <Route path="/tier-lists" element={<CompetitiveIntel />} />
-        <Route path="/strategies" element={<CompetitiveIntel />} />
-        <Route path="/counters" element={<CompetitiveIntel />} />
-        <Route path="/guides" element={<CompetitiveIntel />} />
+
+        {/* ================================= */}
+        {/* UNIFIED GAME INTELLIGENCE */}
+        {/* ================================= */}
+
+        {/* Main Game Intelligence page */}
+        <Route
+          path="/intel"
+          element={<Intel />}
+        />
+
+        {/* Old database landing URL */}
+        <Route
+          path="/database"
+          element={<Intel />}
+        />
+
+        {/* Game Intelligence category pages */}
         {DATABASE_CATEGORIES.map((category) => (
           <Route
             key={category}
             path={`/${category}`}
-            element={<GameDatabasePage category={category} />}
+            element={
+              <Intel initialCategory={category} />
+            }
           />
         ))}
+
+        {/* Individual category record URLs */}
         {DATABASE_CATEGORIES.map((category) => (
           <Route
             key={`${category}-detail`}
             path={`/${category}/:slug`}
-            element={<GameDatabasePage category={category} />}
+            element={
+              <Intel initialCategory={category} />
+            }
           />
         ))}
+
+        {/* ================================= */}
+        {/* COMPETITIVE INTELLIGENCE */}
+        {/* ================================= */}
+
+        <Route
+          path="/meta"
+          element={<CompetitiveIntel />}
+        />
+
+        <Route
+          path="/tier-lists"
+          element={<CompetitiveIntel />}
+        />
+
+        <Route
+          path="/strategies"
+          element={<CompetitiveIntel />}
+        />
+
+        <Route
+          path="/counters"
+          element={<CompetitiveIntel />}
+        />
+
+        <Route
+          path="/guides"
+          element={<CompetitiveIntel />}
+        />
+
+        {/* ================================= */}
+        {/* PLANNER */}
+        {/* ================================= */}
+
+        <Route
+          path="/planner"
+          element={<Planner />}
+        />
+
+        <Route
+          path="/hangar-builder"
+          element={<HangarBuilder />}
+        />
+
+        <Route
+          path="/builds"
+          element={<HangarBuilder />}
+        />
+
+        <Route
+          path="/compare-builds"
+          element={<CompareHangars />}
+        />
+
+        {/* ================================= */}
+        {/* CALCULATORS */}
+        {/* ================================= */}
+
+        <Route
+          path="/calculators"
+          element={<CalculatorLanding />}
+        />
+
+        <Route
+          path="/calculators/resources"
+          element={<ResourcePlanner />}
+        />
+
+        <Route
+          path="/calculators/:kind"
+          element={<UpgradeCalculator />}
+        />
+
+        {/* ================================= */}
+        {/* PROTECTED USER PAGES */}
+        {/* ================================= */}
+
         <Route
           path="/profile"
           element={
@@ -119,6 +239,7 @@ function AppRoutes() {
             </ProtectedRoute>
           }
         />
+
         <Route
           path="/feed"
           element={
@@ -127,6 +248,7 @@ function AppRoutes() {
             </ProtectedRoute>
           }
         />
+
         <Route
           path="/dashboard"
           element={
@@ -135,7 +257,16 @@ function AppRoutes() {
             </ProtectedRoute>
           }
         />
-        <Route path="*" element={<NotFound />} />
+
+        {/* ================================= */}
+        {/* 404 */}
+        {/* ================================= */}
+
+        <Route
+          path="*"
+          element={<NotFound />}
+        />
+
       </Routes>
     </Suspense>
   );
